@@ -2,259 +2,267 @@
   "countries": [
     {
       "code": "US",
-      "count": 33,
+      "count": 36,
       "risk_level": "high",
       "articles": [
         {
-          "title": "\"경쟁사 대비 지나친 저평가\"…베어드, 씨티그룹 '아웃퍼폼' 커버리지 개시",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448024"
+          "title": "[외환] 비트코인發 리스크오프에도 연저점 경신",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448335"
         },
         {
-          "title": "AI가 쏘아 올린 암호화폐 '대지진'…보안업계 \"더는 연습 아니다\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448023"
+          "title": "대만 증시만 유독 낙폭 확대…\"대만 기업들, AI 서버 출하 중단\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448332"
         },
         {
-          "title": "보안 공포에 비트코인 14% 폭락…17년 잠든 지갑도 움직였다",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448006"
-        }
-      ]
-    },
-    {
-      "code": "CN",
-      "count": 26,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "현대차 위기론보다 더 심각한 ‘중국화’",
-          "url": "https://n.news.naver.com/mnews/article/028/0002835362?sid=101"
-        },
-        {
-          "title": "“내년 세계경제, AI가 끌고 고금리가 누른다”",
-          "url": "http://www.datanews.co.kr/news/article.html?no=147958"
-        },
-        {
-          "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "code": "IR",
-      "count": 21,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "[글로벌 마켓 리포트 12월 4일]",
-          "url": "https://www.newspim.com/news/view/20261204000132"
-        },
-        {
-          "title": "예멘 후티 반군 \"사우디 수도 공항·동서 송유관·군 기지 공격\"",
-          "url": "https://www.newspim.com/news/view/20261204000062"
-        },
-        {
-          "title": "Latest Oil Market News and Analysis for Dec. 4",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4"
+          "title": "월가 전문가 \"매파 연준에 시장 변동성 확대…긴축 지속 의문\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448330"
         }
       ]
     },
     {
       "code": "SA",
-      "count": 20,
+      "count": 31,
       "risk_level": "high",
       "articles": [
         {
-          "title": "예멘 후티 반군 \"사우디 수도 공항·동서 송유관·군 기지 공격\"",
-          "url": "https://www.newspim.com/news/view/20261204000062"
+          "title": "사우디, 후티에 또 당했다…수도 랜드마크 타워 드론 피격",
+          "url": "https://n.news.naver.com/mnews/article/088/0001044426?sid=104"
         },
         {
-          "title": "후티 \"사우디 군기지 시리아 장교 사망은 우리 공격 결과\"",
-          "url": "https://n.news.naver.com/mnews/article/055/0001407989?sid=104"
+          "title": "사우디 랜드마크 초고층 빌딩 피격…후티 “정밀 타격 수행”",
+          "url": "https://n.news.naver.com/mnews/article/056/0012308199?sid=104"
         },
         {
-          "title": "The Commodity View: Oil stabilises, while diesel, iron ore and metals fall",
-          "url": "https://www.hellenicshippingnews.com/the-commodity-view-oil-stabilises-while-diesel-iron-ore-and-metals-fall/"
+          "title": "ABS-CBN News. . Houthis strike Saudi skyscraper, Red Sea power plant. #ANCHeadlines",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQS0xDQzBaTTdqTE5aNnN3Mmt5eEtuUGxpYm1zcmNZZlBzdlBRM3NmUzktRTg3MXc4VnFoVkY3UU9vclpwemtSSmlNWTBqSi03OFozN1pDUTZJOWpHclNBUGhvSGd1WndSWnVTNHJLUDlETHN0cFFjTVlIT2pGZ1c1cy1icHpScVNGcjA2aTF5b1hZOHZVVnhIc1NXRnpYU1dqNWdCZ1ZiOXVaZ0pGSVJ3TXcyUWxXVFgzbXBBYUs1aE1lRlk?oc=5"
         }
       ]
     },
     {
       "code": "KR",
-      "count": 15,
+      "count": 29,
       "risk_level": "high",
       "articles": [
         {
-          "title": "데이터플레어, CES 혁신상 2년 연속 수상",
-          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334311"
+          "title": "노스스탠다드 ‘2026 한국포럼 및 디너’",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58348"
         },
         {
-          "title": "현대차 위기론보다 더 심각한 ‘중국화’",
-          "url": "https://n.news.naver.com/mnews/article/028/0002835362?sid=101"
+          "title": "LG 계열사 해킹 정황…LG CNS \"클라우드PC 접속 중단\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448337"
         },
         {
-          "title": "대중국 수출 구조의 변화…한국에 위기다 [더 머니이스트-조평규의 중국...",
-          "url": "https://n.news.naver.com/mnews/article/015/0005361819?sid=101"
+          "title": "52시간제에 제조업 고용·매출 위축…KDI \"유연근로 활용 촉진\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448324"
         }
       ]
     },
     {
-      "code": "IN",
-      "count": 10,
+      "code": "IR",
+      "count": 26,
       "risk_level": "high",
       "articles": [
         {
-          "title": "국제유가, 美 원유 재고·생산량 급증에 하락…WTI 3.02%↓",
-          "url": "https://www.youthdaily.co.kr/news/article.html?no=230765"
+          "title": "프랑스가 디폴트 빠지는 시나리오…\"아르헨이 유력한 도화선\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448329"
         },
         {
-          "title": "비트코인도 6만달러 붕괴...\"금융시장 폭락 시작\" 부자 아빠의 경고",
-          "url": "https://www.mt.co.kr/world/2026/12/04/2026120405460444485"
+          "title": "김정은과 트럼프, 다시 만날 가능성 배제 못해…한국, 보다 적극적으로...",
+          "url": "https://n.news.naver.com/mnews/article/002/0002469305?sid=100"
         },
         {
-          "title": "[현대차그룹 10대 뉴스] 현대차 부진 기아 약진 ...아틀라스 로봇 공개·...",
-          "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769694"
+          "title": "사우디 랜드마크 초고층 빌딩 피격…후티 “정밀 타격 수행”",
+          "url": "https://n.news.naver.com/mnews/article/056/0012308199?sid=104"
         }
       ]
     },
     {
-      "code": "GB",
-      "count": 8,
+      "code": "CN",
+      "count": 18,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
-          "url": "https://www.hellenicshippingnews.com/shadow-fleet-tankers-divert-around-great-britain-to-avoid-the-english-channel/"
+          "title": "“군사동맹에서 동맹경제 전환은 국가 생존과 번영위한 필수 전략”",
+          "url": "https://n.news.naver.com/mnews/article/020/0003767914?sid=004"
         },
         {
-          "title": "Liverpool wins ad hoc port calls as carriers seek alternatives to congestion-hit gateways",
-          "url": "https://theloadstar.com/liverpool-wins-ad-hoc-port-calls-as-carriers-seek-alternatives-to-congestion-hit-gateways/"
+          "title": "대만 증시 5.1% 급락 마감…엔비디아 수출통제 여파에 TSMC 5.3%↓",
+          "url": "https://n.news.naver.com/mnews/article/421/0009331058?sid=101"
         },
         {
-          "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
-        }
-      ]
-    },
-    {
-      "code": "TW",
-      "count": 6,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares"
-        },
-        {
-          "title": "[고래사냥] '성호전자·태성·애경케미칼'! 내일장 고래 종목은?!",
-          "url": "https://www.mt.co.kr/stock/2026/12/04/2026120406197034646"
-        },
-        {
-          "title": "Tariffs, tariffs and more tariffs: will air trade lanes be redirected again?",
-          "url": "https://aircargoweek.com/tariffs-tariffs-and-more-tariffs-will-air-trade-lanes-be-redirected-again/"
+          "title": "포드·르노 공장도 하청 업체로…중국의 전기차 무한 굴기",
+          "url": "https://n.news.naver.com/mnews/article/029/0003063195?sid=101"
         }
       ]
     },
     {
       "code": "YE",
-      "count": 6,
+      "count": 11,
       "risk_level": "high",
       "articles": [
         {
-          "title": "예멘 후티 반군 \"사우디 수도 공항·동서 송유관·군 기지 공격\"",
-          "url": "https://www.newspim.com/news/view/20261204000062"
+          "title": "사우디, 후티에 또 당했다…수도 랜드마크 타워 드론 피격",
+          "url": "https://n.news.naver.com/mnews/article/088/0001044426?sid=104"
         },
         {
-          "title": "[금/유가] 가상화폐 급락에 금 2주래 최고…공급과잉 우려에 유가 하락",
-          "url": "https://www.newspim.com/news/view/20261204000026"
+          "title": "사우디 랜드마크 초고층 빌딩 피격…후티 “정밀 타격 수행”",
+          "url": "https://n.news.naver.com/mnews/article/056/0012308199?sid=104"
         },
         {
-          "title": "유가 3% 안팎 하락…美 원유 생산 사상 최대에 공급 과잉 우려",
-          "url": "https://n.news.naver.com/mnews/article/421/0009326292?sid=101"
+          "title": "[영상] 사우디 수도 267m 타워에 드론 충돌…후티 \"우리가 배후\"",
+          "url": "https://n.news.naver.com/mnews/article/001/0016483979?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "2026 디왈리로 본 인도 소비시장과 한국 소비재 기업의 진출 기회",
+          "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=80&CONTENTS_NO=2&bbsGbn=242&bbsSn=242&pNttSn=245117"
+        },
+        {
+          "title": "India tightens customs warehouse licensing and mandates electronic cargo tracking from January",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTFctcHJDZHRQanhnUDR0NUlDWnk2emxMNXBoUDBlSTVOOUlOYVZwcWdzWkhXYzVncS0zRjlZSVJWLVBiUUI4WWpTNUxaNXo2NUVOWUktZDB3VnVYLUNnYjJfclNnODBzOUh5MFRrel9HZ0hPTmN4T0pmV29tTE1hRkh2QTJhOHROTXhJM2ZneHZPRkZYaHFiNDZSUG9oQ2F2cnhpWThDbUU1UkVwRUc4a0h4R2VhdHFFa0l6Tm1tYlZsQ2toV3c?oc=5"
+        },
+        {
+          "title": "2027년 韓 조선 수주 17% 감소 전망... 수출입은행 \"내년 세계 발주 28% 줄...",
+          "url": "http://www.newskr.kr/news/articleView.html?idxno=108599"
         }
       ]
     },
     {
       "code": "JP",
-      "count": 5,
+      "count": 7,
       "risk_level": "high",
       "articles": [
         {
-          "title": "백종훈 금호석유화학 대표, 세계합성고무협회 공로상 수상자 선정",
-          "url": "https://n.news.naver.com/mnews/article/119/0003162785?sid=101"
+          "title": "日 11월 외환보유액 1조1천684억 달러…전월 대비 감소(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448309"
         },
         {
-          "title": "\"엔화 더 떨어졌다\"...美日 재무 '공조' 의지에도 160엔대, 왜?",
-          "url": "https://www.mt.co.kr/world/2026/12/04/2026120406133925927"
+          "title": "[비즈 인사이트] 금융·가상자산 이어 산업시설 LG엔솔도 뚫렸다…해킹...",
+          "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9295"
         },
         {
-          "title": "수출 유망기업 3000곳 발굴…관세청, 첫 수출부터 재도전까지 돕는다",
-          "url": "https://www.viva100.com/article/20261203501097"
+          "title": "'중동 전선'에 동난 패트리엇…美, 日 증산 불허",
+          "url": "https://www.mt.co.kr/world/2026/12/07/2026120713375160568"
         }
       ]
     },
     {
       "code": "RU",
-      "count": 5,
+      "count": 6,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Shadow Fleet Tankers Divert Around Great Britain to Avoid the English Channel",
-          "url": "https://www.hellenicshippingnews.com/shadow-fleet-tankers-divert-around-great-britain-to-avoid-the-english-channel/"
+          "title": "김정은과 트럼프, 다시 만날 가능성 배제 못해…한국, 보다 적극적으로...",
+          "url": "https://n.news.naver.com/mnews/article/002/0002469305?sid=100"
         },
         {
-          "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+          "title": "12월1주 유가↑, 지정학적 공급 불안 확대",
+          "url": "http://amenews.kr/news/view.php?idx=69005"
         },
         {
-          "title": "한러항로/ 물동량 둔화에 운임도 ‘주춤’",
-          "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148625"
+          "title": "NATO Explains Benefits For Ukraine Of Strikes On Russian Military Logistics",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTFJZnJxN3MwS0dXR0hxMWRXemY1Rk95NV9tdHIwMGV3ZnMyOHdlelh6UnZLWjlfMkZJV2lpeXZ5M3A3WnF0bEs4djBxT1Bra2FKVUtCQUpXeDdNbWE1TmszZXgyQTFRNmU2YVpQSENhS2RCTHU0N09PQXlIemZNem1zckF0T2hGeG51WTNTQUdtblhFb09VbXVsZw?oc=5"
         }
       ]
     },
     {
-      "code": "UA",
-      "count": 5,
+      "code": "GB",
+      "count": 6,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+          "title": "英매체 영향력 100인 선정..'얼굴없는' 韓 파워맨 [여의도 Pick!]",
+          "url": "https://news.mtn.co.kr/article/2026120709041212040"
         },
         {
-          "title": "'It used to be against my morals': The young defence entrepreneurs",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy070x0j8do?at_medium=RSS&at_campaign=rss"
+          "title": "Tankers: VLCC Rates Trending Downwards",
+          "url": "https://www.hellenicshippingnews.com/tankers-vlcc-rates-trending-downwards/"
         },
         {
-          "title": "미 특사, 푸틴에 휴전 요청…루비오 \"확전 땐 상상 못할 결과\"",
-          "url": "https://www.voakorea.com/a/us-russia-ukraine-120226/8230415.html"
+          "title": "NATO Explains Benefits For Ukraine Of Strikes On Russian Military Logistics",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTFJZnJxN3MwS0dXR0hxMWRXemY1Rk95NV9tdHIwMGV3ZnMyOHdlelh6UnZLWjlfMkZJV2lpeXZ5M3A3WnF0bEs4djBxT1Bra2FKVUtCQUpXeDdNbWE1TmszZXgyQTFRNmU2YVpQSENhS2RCTHU0N09PQXlIemZNem1zckF0T2hGeG51WTNTQUdtblhFb09VbXVsZw?oc=5"
         }
       ]
     },
     {
-      "code": "SG",
-      "count": 2,
-      "risk_level": "medium",
+      "code": "TW",
+      "count": 5,
+      "risk_level": "high",
       "articles": [
         {
-          "title": "MR2 markets are finding their floor",
-          "url": "https://www.hellenicshippingnews.com/mr2-markets-are-finding-their-floor/"
+          "title": "대만 증시만 유독 낙폭 확대…\"대만 기업들, AI 서버 출하 중단\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448332"
         },
         {
-          "title": "166년 역사의 러시아 블라디보스톡항, AI를 만나다",
-          "url": "http://dream.kotra.or.kr/kotranews/cms/news/actionKotraBoardDetail.do?SITE_NO=3&MENU_ID=180&CONTENTS_NO=1&bbsGbn=243&bbsSn=243&pNttSn=245405"
+          "title": "대만 증시 5.1% 급락 마감…엔비디아 수출통제 여파에 TSMC 5.3%↓",
+          "url": "https://n.news.naver.com/mnews/article/421/0009331058?sid=101"
+        },
+        {
+          "title": "[ASIA BIZ] 총성 없이도 무너진다…'대만 위기' 시뮬레이션 속 일본 경제",
+          "url": "https://www.ajunews.com/view/20261205142816803"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "금산 인삼, 베트남 수출상담회서 918만 달러 상담 실적 달성",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115903"
+        },
+        {
+          "title": "New plan seeks to manage trade surpluses, mitigate trade risks",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbl9CVVY2SVFYbmZwbEpGWVd1V2g4TjVtc2xSdkIzRTUyQkowQkJNY0UtbG91UElEU0ZJN2s1TVRUbGF6aGlPMVEwMWNsd002aGtrN2phYllfU2VFbkQ5TE5WQ3c5UHRMZENPMDJueUthZlp2Zm54N05tSTRSZjJHTFdzRlZXQjRIWlJZc3BEejJDeTh5TlpsR2l3Q2g5LWs3TGdOaVV2RHJBMzRzZXJIaHJyTy1UZVhTWUVXcDRWengwczBURUtoX01R?oc=5"
+        },
+        {
+          "title": "문정우 금산군수, 베트남 '인삼 세일즈 외교'…국회의장 만나 통관 장벽...",
+          "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/07/2026120750149.html"
         }
       ]
     },
     {
       "code": "FR",
-      "count": 2,
+      "count": 3,
       "risk_level": "medium",
       "articles": [
         {
-          "title": "Air France KLM Martinair Cargo introduce goSAF to support customer’s ESG reporting",
-          "url": "https://aircargoweek.com/air-france-klm-martinair-cargo-introduce-gosaf-to-support-customers-esg-reporting/"
+          "title": "프랑스가 디폴트 빠지는 시나리오…\"아르헨이 유력한 도화선\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448329"
         },
         {
-          "title": "Tug strike threatens vessel movements at French ports",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWlJYVZUZmFVTHRIVlRLSjg5Unl3NXdsa2QwQ2xOTXVPZUVLLTdBM0VndXRyUGwxbjFQTTVQM0lzUHIwMG85THNwWEFqcW1hQnVkSXB0MXpMNDlUNlNac3g2NVFnWlFVN3VFZjg0d1EyN19VSTUzOFJMZFRrNnQzMms3QlI0ZkY5WjA0?oc=5"
+          "title": "[국제금융 브리핑] 12월 FOMC 0.25%p 인상 전망...점도표·11월 물가에 쏠...",
+          "url": "https://www.tokenpost.kr/news/economy/450455"
+        },
+        {
+          "title": "CMA CGM drops Huelva from weekly ALGOM service",
+          "url": "https://container-news.com/cma-cgm-drops-huelva-from-weekly-algom-service/"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "김정은과 트럼프, 다시 만날 가능성 배제 못해…한국, 보다 적극적으로...",
+          "url": "https://n.news.naver.com/mnews/article/002/0002469305?sid=100"
+        },
+        {
+          "title": "12월1주 유가↑, 지정학적 공급 불안 확대",
+          "url": "http://amenews.kr/news/view.php?idx=69005"
+        },
+        {
+          "title": "NATO Explains Benefits For Ukraine Of Strikes On Russian Military Logistics",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTFJZnJxN3MwS0dXR0hxMWRXemY1Rk95NV9tdHIwMGV3ZnMyOHdlelh6UnZLWjlfMkZJV2lpeXZ5M3A3WnF0bEs4djBxT1Bra2FKVUtCQUpXeDdNbWE1TmszZXgyQTFRNmU2YVpQSENhS2RCTHU0N09PQXlIemZNem1zckF0T2hGeG51WTNTQUdtblhFb09VbXVsZw?oc=5"
         }
       ]
     },
@@ -264,12 +272,34 @@
       "risk_level": "low",
       "articles": [
         {
-          "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-          "url": "https://www.cnbc.com/2026/12/03/russia-ukraine-war-kyiv-germany-embassy-uk.html"
+          "title": "How importers are using stablecoins to pay suppliers on time",
+          "url": "https://theloadstar.com/how-importers-are-using-stablecoins-to-pay-suppliers-on-time/"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Biofuel Bunker Snapshot: B30-VLSFO premium over VLSFO widens on the week",
+          "url": "https://www.hellenicshippingnews.com/biofuel-bunker-snapshot-b30-vlsfo-premium-over-vlsfo-widens-on-the-week/"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "K뷰티 수출 훈풍에도 중동발 냉기…물류 악재 뚫고 중동으로 향하는 이...",
+          "url": "https://n.news.naver.com/mnews/article/421/0009328761?sid=101"
         }
       ]
     }
   ],
-  "total_crisis_countries": 15,
-  "generated_at": "2026-12-04T00:16:39Z"
+  "total_crisis_countries": 17,
+  "generated_at": "2026-12-07T06:56:22Z"
 }
