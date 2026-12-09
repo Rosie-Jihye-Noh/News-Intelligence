@@ -1,0 +1,316 @@
+{
+  "countries": [
+    {
+      "code": "KR",
+      "count": 43,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "KMI, 북극 정책 연구·국제협력 확대",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334396"
+        },
+        {
+          "title": "국내 ‘컨’항만 생산성 5분기 연속 하락세",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334391"
+        },
+        {
+          "title": "KMI “해운·물류·해사 융합연구 본격화”",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334388"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 27,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 정책 기대 식으며 약세…물가 지표도 부담",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448817"
+        },
+        {
+          "title": "중국화운, PVG-DFW 주3편 화물노선",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61431"
+        },
+        {
+          "title": "美 의회, 전작권 전환·주한미군 감축 감독권 강화",
+          "url": "https://n.news.naver.com/mnews/article/005/0001890260?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 25,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[포착] 빈살만, 원전 지으려는데 수도 랜드마크 또 피격…안전 우려 커...",
+          "url": "https://n.news.naver.com/mnews/article/081/0003707512?sid=104"
+        },
+        {
+          "title": "후티 반군의 사우디 수도 300m 고층건물 공격에 13명 부상",
+          "url": "https://n.news.naver.com/mnews/article/003/0014373827?sid=104"
+        },
+        {
+          "title": "후티, 사우디 '킹덤 타워' 공격…리야드 고층빌딩 잇단 피격",
+          "url": "https://n.news.naver.com/mnews/article/018/0006422925?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 24,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[채권-마감] 제한된 거래량 속 주가 주시…국고 10년 6.7bp↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448819"
+        },
+        {
+          "title": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448816"
+        },
+        {
+          "title": "JP모건 \"美 증시 AI 불확실성 여전…신중한 태도 유지해야\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448798"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 16,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[포착] 빈살만, 원전 지으려는데 수도 랜드마크 또 피격…안전 우려 커...",
+          "url": "https://n.news.naver.com/mnews/article/081/0003707512?sid=104"
+        },
+        {
+          "title": "후티, 사우디 '킹덤 타워' 공격…리야드 고층빌딩 잇단 피격",
+          "url": "https://n.news.naver.com/mnews/article/018/0006422925?sid=104"
+        },
+        {
+          "title": "이란戰에…항공기들, 달 95차례 왕복 만큼 추가 비행",
+          "url": "https://n.news.naver.com/mnews/article/018/0006422832?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "국회에 발목 잡힌 조각투자…상품확대 2028년으로 밀리나",
+          "url": "https://www.mt.co.kr/stock/2026/12/09/2026120915064115755"
+        },
+        {
+          "title": "\"이란 국민, 경제 전망과 국가 지도부 지지 역대 최악 수준\"",
+          "url": "https://n.news.naver.com/mnews/article/052/0002444456?sid=104"
+        },
+        {
+          "title": "이란戰에…항공기들, 달 95차례 왕복 만큼 추가 비행",
+          "url": "https://n.news.naver.com/mnews/article/018/0006422832?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[기고] 법인 빌려 입점한 K뷰티, 세금까지 빌릴 수는 없다",
+          "url": "https://www.mt.co.kr/industry/2026/12/09/2026120912272918530"
+        },
+        {
+          "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+          "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[투자 노하우] 러시아의 잇단 영공 침범에 유럽 안보 위기 고조",
+          "url": "https://n.news.naver.com/mnews/article/374/0000548486?sid=101"
+        },
+        {
+          "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "아자뉴스바이트 20261209",
+          "url": "http://kor.theasian.asia/archives/424501"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[도쿄증시-마감] FOMC 관망세 속 장 내내 약세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448816"
+        },
+        {
+          "title": "일본도 대미 투자 '진통'...\"입금 요구한 러트닉에 항의 서한\"",
+          "url": "https://n.news.naver.com/mnews/article/052/0002444510?sid=104"
+        },
+        {
+          "title": "LCC 실적 가른 일본 노선…통합 진에어 출범, 불붙는 3사 경쟁",
+          "url": "https://n.news.naver.com/mnews/article/293/0000094503?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "스페이스X 합병 무산된 테슬라…\"주가 26% 더 떨어질 수도\"",
+          "url": "https://n.news.naver.com/mnews/article/421/0009335799?sid=104"
+        },
+        {
+          "title": "이란戰에…항공기들, 달 95차례 왕복 만큼 추가 비행",
+          "url": "https://n.news.naver.com/mnews/article/018/0006422832?sid=101"
+        },
+        {
+          "title": "[Biz-inside,China] 드론이 혈압약 배달하고 초원 위 열기구 띄운다...저...",
+          "url": "https://n.news.naver.com/mnews/article/025/0003571282?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[컴업 2026] 독일 블리츠 레이저, 'K-스타트업 그랜드 챌린지' 우승…韓...",
+          "url": "https://n.news.naver.com/mnews/article/030/0003495177?sid=101"
+        },
+        {
+          "title": "'역대 최악 부진' 국가대표 수비수 김민재, 레전드 충격 혹평 \"정말 형편없다, 의지도 안 보여\"... '대굴욕' 최저 평점",
+          "url": "https://www.mt.co.kr/sports/2026/12/09/2026120917123787647"
+        },
+        {
+          "title": "[투자 노하우] 러시아의 잇단 영공 침범에 유럽 안보 위기 고조",
+          "url": "https://n.news.naver.com/mnews/article/374/0000548486?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Taiwan's National Sun Yat-sen University Semiconductor College Invests NT$400 Million (approx. $12.1 Million) to Move into Kaohsiung Port Warehouse 6, Training 200 AI Packaging and Testing Talents Annually",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zYUxyNll1eld5TXFQdGc4bVZ6V0x4Z2tVdGp0WUdTTEpHSHVnRV9MQlBEdkJJblV2VGphZHpfaXFIS1Qta1RyY2p5RWVCb0Rra2tOTWZTWnNsazh3TFJsRmVkRWtRdkZLWGFJYTJwanpqOUVuTmc?oc=5"
+        },
+        {
+          "title": "“60만원이면 기업망 접근”… 韓 반도체부터 철강까지 공격대상[랜섬웨...",
+          "url": "https://n.news.naver.com/mnews/article/021/0002838781?sid=101"
+        },
+        {
+          "title": "요미우리 “대만 유사시 韓 해상 수송로 위기…日과 연대 강화해야”",
+          "url": "https://n.news.naver.com/mnews/article/029/0003063578?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "JCB boss called before MPs over claims its diggers are being sold to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+          "url": "https://www.cnbc.com/2026/12/08/trump-ukraine-aid-government-shut-down.html"
+        },
+        {
+          "title": "Russia Claims Drone Strike On Cargo Ship Carrying Military Cargo At Ukraine’s Odesa Port",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjhRUFYtcXhWS192SmV2VGV2THFia2lxNTFzbzl6enp5NkcycDhtcXJJTXEtSXpESTFCVUp3cUM0dC11aldTWVhFWWdDRjZwQ19ZcU90SUJFS3F5RFBtZzAyU1dfZDh3ZW5QYzBNNWlIWHhXRHZVa2paT1FVVG5EZVdWcGR3QQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[사설] 불법 환적·원산지 세탁 근절해야 한다",
+          "url": "https://www.viva100.com/article/20261209500639"
+        },
+        {
+          "title": "Airport congestion forces air cargo detours – from Brazil to Asia",
+          "url": "https://theloadstar.com/airport-congestion-forces-air-cargo-detours-from-brazil-to-asia/"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "European harbour masters urge resolution as French tug crews vote on strike",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbndpS3NNM0RZZjFod0NPOUplQzY4bnJIdUV4Y0ZFdVlfNldyTjRlNENkMDJ1ektqVlppN3lkVHdwOVFkUU9KMHFod3dBVVBPcU5COHNCSWFtMlJyaF82NUVnRy04cXUtS214VzQ4YXNuR3VsdTlIeDdETWIzNVZBTWdEVE9UNTVUbUZWMGN6QWRaOU5zcXNr0gGkAUFVX3lxTE40XzFKNEdPM2RvYUNUNkNUVEhUZ3p6aTd6VTBWZlRvZkxTZ3RTelpzNnlXdHBWT0NMbWVpRmNYSHA2MGpLYlQ3SFZXX1Y4THdEZjJfWHJsV0hqSDRTczVrUFRVbHhiQUsybjByYi0xX1VKWnZTZ1l6WUdLcXhSRkIzWGpBOWpVV2FGaWV0dVM4TGlfS0ZpOTZPNm1hWG4tTUpHaVRL?oc=5"
+        },
+        {
+          "title": "[국제금융 브리핑] 12월 FOMC 0.25%p 인상 전망...점도표·11월 물가에 쏠...",
+          "url": "https://www.tokenpost.kr/news/economy/450455"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "로테르담항, 수소배관 화재로 터미널 마비",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61402"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "주필리핀 한국대사관 \"남중국해 긴장 고조 행위 우려…평화·안정 지지...",
+          "url": "https://n.news.naver.com/mnews/article/047/0002538835?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Hong Kong-flagged vessel carrying 23 Indian seafarers attacked in UAE port, all crew safe: Shipping Minister",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTZNaGtVeVhnZGVOcjQxMjdCdUVrYmNOYlFvS29id2pCekdQeWk2WXA0d2czcmpEcTNxZGtiRjRwZ2JyVUxlQTVrbTFBRVQ2S3NFUzN4dmZuU3k3elAzVG5lU283YVE0SkowUF92SDhLY1lSVzByOHgzOFFqODJycTNwSUZ6ZUtDTlBkWlpMeFh0VmY3akZIdFZIdDBiMlQtV3l5ZW15b3VNQU5xQV9ESjFLMVFFcjJWMjB3RG1qeGJtTGllZlNCQ25LTGo5cXR6ZzcyTzM1V1VIbDBpQWV5Uzhhb1Y?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 18,
+  "generated_at": "2026-12-09T10:16:37Z"
+}
