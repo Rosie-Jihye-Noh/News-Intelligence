@@ -1,0 +1,324 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 37,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[외환-마감] FOMC 불확실성 해소 후 양방향 수급…1,320원대 초반",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449039"
+        },
+        {
+          "title": "[중국증시-마감] 美 기술 규제 속 반도체주 강세에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449035"
+        },
+        {
+          "title": "엔스케일, 자금 문제로 앤트로픽용 데이터센터 공사 중단",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449000"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 33,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 美 기술 규제 속 반도체주 강세에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449035"
+        },
+        {
+          "title": "[미리보는 이데일리 신문]美 중국차 15년 봉쇄 韓 골든타임 얻었다",
+          "url": "https://n.news.naver.com/mnews/article/018/0006423723?sid=101"
+        },
+        {
+          "title": "Freight Right warns of potential year-end surge in China–US freight rates",
+          "url": "https://container-news.com/freight-right-warns-of-potential-year-end-surge-in-china-us-freight-rates/"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 32,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "KMI, ‘대한민국 공공브랜드 대상’ 최우수상 수상",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=323951"
+        },
+        {
+          "title": "UPA, ’26년 한국안전학회 안전경영대상서 우수상 수상",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58370"
+        },
+        {
+          "title": "김여정, 한미 NCG 반발…\"국가수반 위임, 핵보유 의지 재천명\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/10/2026121020462143911"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 24,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "빈살만, 후티 공세 격화에도 두문불출…안보 실패 의식했나",
+          "url": "https://n.news.naver.com/mnews/article/421/0009339157?sid=104"
+        },
+        {
+          "title": "후티 반군, ‘사우디 자존심’ 99층 킹덤타워 때렸다",
+          "url": "https://n.news.naver.com/mnews/article/449/0000370360?sid=104"
+        },
+        {
+          "title": "킹덤타워의 연기와 동맹의 딜레마 [코즈모폴리턴] ​",
+          "url": "https://n.news.naver.com/mnews/article/028/0002836318?sid=110"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 21,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "빈살만, 후티 공세 격화에도 두문불출…안보 실패 의식했나",
+          "url": "https://n.news.naver.com/mnews/article/421/0009339157?sid=104"
+        },
+        {
+          "title": "Yemen’s impact on the war between the United States and Iran",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRkdmYzczSmxYTE5TWXIzdWJSUkh4amJTTk5xY2lxMHJ6N3RqaUhwT3RQYVFYLUNQLXA4THJxb1A2WGx0dWJ3MU96WkF4b2lfUEpuc0o0UWFzdjNRcUFDOEhZV3gtUHNDM0k5TVBLQTNlMHc0QllpdHhRWDE3X3Z1bklwVXQ0aURZREFLTTVmbFZGcGVHSmozajhockw0YW5PTmxkbDZTMDJhOFFQZ0pFTlFVRnR5UUl4ajlWNlRhN1Y?oc=5"
+        },
+        {
+          "title": "후티 반군, ‘사우디 자존심’ 99층 킹덤타워 때렸다",
+          "url": "https://n.news.naver.com/mnews/article/449/0000370360?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 18,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 美 기술 규제 속 반도체주 강세에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449035"
+        },
+        {
+          "title": "빈살만, 후티 공세 격화에도 두문불출…안보 실패 의식했나",
+          "url": "https://n.news.naver.com/mnews/article/421/0009339157?sid=104"
+        },
+        {
+          "title": "트럼프, 미군 사령관 우려에도 이란 전쟁 밑어붙여…NYT \"미 중부사령관...",
+          "url": "https://n.news.naver.com/mnews/article/002/0002469974?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Putin Moves to Revive Grain Exports Curbed by Black Sea Attacks",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/putin-moves-to-revive-grain-exports-curbed-by-black-sea-attacks"
+        },
+        {
+          "title": "푸틴 \"우크라 종전 협상, 도네츠크 완전 점령 후 고려 가능\"",
+          "url": "https://www.mt.co.kr/world/2026/12/10/2026121020240439162"
+        },
+        {
+          "title": "푸틴 \"우크라 종전 협상, 도네츠크 완전 점령 후 고려 가능\"",
+          "url": "https://n.news.naver.com/mnews/article/008/0005453852?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Jewelry Sales Boost Britain's Top Rolex Seller",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/jewelry-sales-boost-britain-s-top-rolex-seller-video"
+        },
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "EU, 中 통상위협에 신속 반격 ‘킬 스위치’ 도입…'공급망 의존도 탈피...",
+          "url": "https://n.news.naver.com/mnews/article/005/0001890535?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "India eases state refiners’ chartering of Chinese, Hong Kong ships amid Middle East war",
+          "url": "https://www.hellenicshippingnews.com/india-eases-state-refiners-chartering-of-chinese-hong-kong-ships-amid-middle-east-war/"
+        },
+        {
+          "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+          "url": "https://www.cnbc.com/2026/12/10/us-trade-trump-modi-india.html"
+        },
+        {
+          "title": "내년 주한미군 역외 투입 가능성…방위비·전작권 변수",
+          "url": "https://n.news.naver.com/mnews/article/417/0001167435?sid=100"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "푸틴 \"우크라 종전 협상, 도네츠크 완전 점령 후 고려 가능\"",
+          "url": "https://www.mt.co.kr/world/2026/12/10/2026121020240439162"
+        },
+        {
+          "title": "푸틴 \"우크라 종전 협상, 도네츠크 완전 점령 후 고려 가능\"",
+          "url": "https://n.news.naver.com/mnews/article/008/0005453852?sid=104"
+        },
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Thyssenkrupp sees improved steel outlook, but calls for further policy support",
+          "url": "https://www.hellenicshippingnews.com/thyssenkrupp-sees-improved-steel-outlook-but-calls-for-further-policy-support/"
+        },
+        {
+          "title": "[종목상담 주식민원처리반] 유리기판 커팅 및 용접 기술력 보유 '한빛레이저'",
+          "url": "https://www.mt.co.kr/stock/2026/12/10/2026121018267079926"
+        },
+        {
+          "title": "LG엔솔, 사이버 공격에 신속 대응 빛났다 … 87시간 만 완전 정상화",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050330.html"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "아직은 안 망했다는 일본차 근황…근데 좀 심각함 [핫클립]",
+          "url": "https://n.news.naver.com/mnews/article/056/0012310831?sid=104"
+        },
+        {
+          "title": "대한항공 통합 다음날 일본행 띄우는 트리니티..독과점 방지 장치 시험대",
+          "url": "https://www.mt.co.kr/industry/2026/12/10/2026121014133840152"
+        },
+        {
+          "title": "“60만원이면 기업망 접근”… 韓 반도체부터 철강까지 공격대상[랜섬웨...",
+          "url": "https://n.news.naver.com/mnews/article/021/0002838781?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Nvidia Warns of ‘Material’ Fines, Nscale Highlights AI Funding Strain",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-10/the-opening-trade-12-10-2026-video"
+        },
+        {
+          "title": "“60만원이면 기업망 접근”… 韓 반도체부터 철강까지 공격대상[랜섬웨...",
+          "url": "https://n.news.naver.com/mnews/article/021/0002838781?sid=101"
+        },
+        {
+          "title": "요미우리 “한국 사실상 ‘섬나라’, 유사시 해상 수송로 위기…日과 연...",
+          "url": "https://n.news.naver.com/mnews/article/029/0003063578?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[K-소비재 3대축] 해외 매출 70% 오리온…현지 공장 증설 승부수",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=570278"
+        },
+        {
+          "title": "[아시아라운드업 20261209] 방글라데시 의류 노동자 대규모 시위 후 2천...",
+          "url": "http://kor.theasian.asia/archives/424531"
+        },
+        {
+          "title": "주필리핀 한국대사관 \"남중국해 긴장 고조 행위 우려…평화·안정 지지...",
+          "url": "https://n.news.naver.com/mnews/article/047/0002538835?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Tanker Attacks Spread Beyond the Strait of Hormuz to UAE Anchorages",
+          "url": "https://www.hellenicshippingnews.com/tanker-attacks-spread-beyond-the-strait-of-hormuz-to-uae-anchorages/"
+        },
+        {
+          "title": "Hong Kong-flagged vessel carrying 23 Indian seafarers attacked in UAE port, all crew safe: Shipping Minister",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcTZNaGtVeVhnZGVOcjQxMjdCdUVrYmNOYlFvS29id2pCekdQeWk2WXA0d2czcmpEcTNxZGtiRjRwZ2JyVUxlQTVrbTFBRVQ2S3NFUzN4dmZuU3k3elAzVG5lU283YVE0SkowUF92SDhLY1lSVzByOHgzOFFqODJycTNwSUZ6ZUtDTlBkWlpMeFh0VmY3akZIdFZIdDBiMlQtV3l5ZW15b3VNQU5xQV9ESjFLMVFFcjJWMjB3RG1qeGJtTGllZlNCQ25LTGo5cXR6ZzcyTzM1V1VIbDBpQWV5Uzhhb1Y?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+          "url": "https://www.cnbc.com/2026/12/09/france-bonds-lisnard-election-budget.html"
+        },
+        {
+          "title": "European harbour masters urge resolution as French tug crews vote on strike",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbndpS3NNM0RZZjFod0NPOUplQzY4bnJIdUV4Y0ZFdVlfNldyTjRlNENkMDJ1ektqVlppN3lkVHdwOVFkUU9KMHFod3dBVVBPcU5COHNCSWFtMlJyaF82NUVnRy04cXUtS214VzQ4YXNuR3VsdTlIeDdETWIzNVZBTWdEVE9UNTVUbUZWMGN6QWRaOU5zcXNr0gGkAUFVX3lxTE40XzFKNEdPM2RvYUNUNkNUVEhUZ3p6aTd6VTBWZlRvZkxTZ3RTelpzNnlXdHBWT0NMbWVpRmNYSHA2MGpLYlQ3SFZXX1Y4THdEZjJfWHJsV0hqSDRTczVrUFRVbHhiQUsybjByYi0xX1VKWnZTZ1l6WUdLcXhSRkIzWGpBOWpVV2FGaWV0dVM4TGlfS0ZpOTZPNm1hWG4tTUpHaVRL?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "[사설] 불법 환적·원산지 세탁 근절해야 한다",
+          "url": "https://www.viva100.com/article/20261209500639"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "로테르담항, 수소배관 화재로 터미널 마비",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61402"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 18,
+  "generated_at": "2026-12-10T13:36:48Z"
+}
