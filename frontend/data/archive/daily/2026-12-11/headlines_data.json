@@ -1,0 +1,66 @@
+{
+  "headlines": [
+    {
+      "id": "d60f9d4f04f9",
+      "title": "인천공항, 국제선 여객 ' 역대 최대' 세계 2위 전망 … T3· 5활주로 등 ...",
+      "content_summary": "올해 인천공항 항공화물 처리량은 312만톤을 기록할 것으로 예측됐다. 이는 코로나19 시기에 화물 처리량이 급증한 2021년(332만톤)에 이어 역대 두 번째 규모다. 인천공항은 2001년 개항 이후 1∼4단계의 건설사업을 통해...",
+      "source_name": "Naver News",
+      "url": "https://ic.newdaily.co.kr/site/data/html/2026/12/11/2026121150239.html",
+      "published_at_utc": "2026-12-11T07:08:00Z",
+      "group_count": 9,
+      "insights": {}
+    },
+    {
+      "id": "b667fc8a7653",
+      "title": "미 무역대표 \"한국이 중국산 부품 세탁...미국에 해 끼쳐\"",
+      "content_summary": "그리어 대표는 \"트럼프 대통령은 이러한 해로운 정책들을 바로잡고, 다른 국가들이 그것을 폐지하도록 설득하기 위해 최근 우리의 주요 교역 상대국 중 일부를 대상으로 표적 관세를 제안한 것\"이라고 밝혔습니다....",
+      "source_name": "Naver News",
+      "url": "https://n.news.naver.com/mnews/article/052/0002445671?sid=104",
+      "published_at_utc": "2026-12-11T13:50:00Z",
+      "group_count": 6,
+      "insights": {}
+    },
+    {
+      "id": "5194bc8cf32c",
+      "title": "‘50일 북극항로’ 기간·연료비 절감",
+      "content_summary": "기존 수에즈 운하를 지나는 항로보다 편도 운항 기간이 열흘 가량 짧아지면서, 연료비를 5.5% 줄인 겁니다. 중유보다 비싼 선박용 경유를 쓰고도 아낀 건데, 중동전쟁 이전의 유가 수준이었다면 21%까지 절감했을 것으로...",
+      "source_name": "Naver News",
+      "url": "https://n.news.naver.com/mnews/article/449/0000370423?sid=115",
+      "published_at_utc": "2026-12-11T04:58:00Z",
+      "group_count": 6,
+      "insights": {}
+    },
+    {
+      "id": "68511a178433",
+      "title": "Iran to bar ships calling at Israeli ports from Hormuz for 2 years",
+      "content_summary": "Iran to bar ships calling at Israeli ports from Hormuz for 2 years Anadolu Ajansı",
+      "source_name": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMEtDMEdiQ1JURTl1MkZVSjVTT1JaSVFOTzdjcDRxSWtHb2stcVF3dkRSbERNRWZmNkR0NExLQXJ1dU1oSG82M0ZFMTF0QXo2azdrWUZzckl6RDdzOWQtZFNrdFlsN2NUblc5ekV3TjAtazViTHpmX2k3RGRITE9mMDV1SmMzbXJHR3BJZFg0R3RBbXlWSXI2X1dxaER5WGpJaG12SG03UlBNc1JSa1JTbTdhaHY?oc=5",
+      "published_at_utc": "2026-12-11T13:13:05Z",
+      "group_count": 4,
+      "insights": {}
+    },
+    {
+      "id": "1ca04ca5af47",
+      "title": "Port of Long Beach heads for record 10 million TEUs in 2026",
+      "content_summary": "Port of Long Beach heads for record 10 million TEUs in 2026 Port Technology",
+      "source_name": "Port Technology",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeU1WSW9lMnNQaE1TWFlQSG93M0E2OVhNX0dtWERyVGRtWlFzMUYyaUJaN3I2TkhKSmhjVE02Q2ZpNVVtSmFtRWZzQ2ZmeHpJYVlRLVFJRElRWGN3UENQck85LWxKcGV3eDRmUlpyT0RYWXlLWS1KejJ6Nl9sSnZvb2JzOFMzRW5OYlJkdUNhNEsyUQ?oc=5",
+      "published_at_utc": "2026-12-11T12:23:02Z",
+      "group_count": 4,
+      "insights": {}
+    },
+    {
+      "id": "e0da31608140",
+      "title": "CMA CGM names 15,000 TEU methanol dual-fuel containership in China",
+      "content_summary": "CMA CGM names 15,000 TEU methanol dual-fuel containership in China Manifold Times",
+      "source_name": "Manifold Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZnZtYjl1ZmRtRmFpN01DOHRjZjlEX3NJcG9FZi16YUVUT2xpZlZLWlJXaWZkRmRQZXBDV1BnanliQ0dqTGdRNW9ZaDV2Nkt5VDIzUUhKU3l4dW5DVHVIRFVPbzd0RlB3Q2o0SXVEY3pTck03Wml2cUlEczhnMFFSRGd4akF1MjBURnlqWlRxdkpIYlp4Ui1VdWhnU2lMdmgyanlF?oc=5",
+      "published_at_utc": "2026-12-11T06:42:32Z",
+      "group_count": 4,
+      "insights": {}
+    }
+  ],
+  "total": 6,
+  "generated_at": "2026-12-11T14:08:00Z"
+}
