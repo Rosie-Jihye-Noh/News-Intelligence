@@ -2,248 +2,229 @@
   "countries": [
     {
       "code": "US",
-      "count": 38,
+      "count": 31,
       "risk_level": "high",
       "articles": [
         {
-          "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449260"
+          "title": "WTI 선물, 이란의 쿠웨이트 주둔 미군 드론 통신센터 공격 소식에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449505"
         },
         {
-          "title": "[채권-마감] 30년 금리 9.0bp↓…AI 투자 우려에 채권 매력 부각",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449259"
+          "title": "李대통령, 지지율 하락 속 '한준호 임명' 정면 돌파…野 \"민심과 전쟁 선포\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449490"
         },
         {
-          "title": "[중국증시-마감] 美 AI 자금 우려·반도체 규제 경계에 하락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449255"
-        }
-      ]
-    },
-    {
-      "code": "KR",
-      "count": 34,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "최태원 \"메모리 반도체 수요 앞으로도 견조할 수밖에 없어\"(종합)",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449227"
-        },
-        {
-          "title": "최태원 \"AI 수요에 문제없다…투자 후 리턴 제때 돌아오는 것에 의구심\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449219"
-        },
-        {
-          "title": "미국 무역대표 \"한국 기업이 중국산 부품 '세탁'해 수출”",
-          "url": "https://n.news.naver.com/mnews/article/437/0000525224?sid=104"
+          "title": "BTIG \"美 증시에 불길한 신호…나스닥100, 추가 하락 위험\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449479"
         }
       ]
     },
     {
       "code": "IR",
-      "count": 29,
+      "count": 25,
       "risk_level": "high",
       "articles": [
         {
-          "title": "국제유가, 美·이란 갈등 완화 기대에 2%대 하락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449225"
+          "title": "WTI 선물, 이란의 쿠웨이트 주둔 미군 드론 통신센터 공격 소식에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449505"
         },
         {
-          "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-          "url": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html"
+          "title": "이란 해군, 호르무즈서 유조선 4척 화재 발표…\"기뢰 충돌\"",
+          "url": "https://www.newspim.com/news/view/20261214001339"
         },
         {
-          "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
-          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss"
+          "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+          "url": "https://www.cnbc.com/2026/12/14/bp-oil-gas-deal-north-sea-production.html"
         }
       ]
     },
     {
-      "code": "SA",
-      "count": 23,
+      "code": "KR",
+      "count": 25,
       "risk_level": "high",
       "articles": [
         {
-          "title": "빈살만, 美 G20 정상회의 불참…\"사우디 안보 직접 감독\"",
-          "url": "https://n.news.naver.com/mnews/article/421/0009341122?sid=104"
+          "title": "“안전은 기본, 원칙 지키며 위기 극복”",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334459"
         },
         {
-          "title": "예멘 대학 시험 중 떨어진 폭탄…12명 부상",
-          "url": "https://n.news.naver.com/mnews/article/449/0000370487?sid=104"
+          "title": "한수원, 안전문화 확산 박차…산업안전보건공단과 협력",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449491"
         },
         {
-          "title": "Saudi enemy airstrikes target Dhamar customs office",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5GTXBSVWxGTUxEbzhZQXFVN3N6UFpCLU9abGZnM2F0dlV6dzZIWE5IVGZ0TDBmUWpwNU53QndHaVBuOTFtSU1WRnBCajBjMDA?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "YE",
-      "count": 19,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "예멘 대학 시험 중 떨어진 폭탄…12명 부상",
-          "url": "https://n.news.naver.com/mnews/article/449/0000370487?sid=104"
-        },
-        {
-          "title": "곡물가 외부 변수에 하락 전환 남미 작황 호조·공급 확대 압력",
-          "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84209"
-        },
-        {
-          "title": "이란 전쟁이 안긴 1조달러 '잭팟'…글로벌 석유업계, 내년에도 웃을까",
-          "url": "https://n.news.naver.com/mnews/article/003/0014377978?sid=104"
+          "title": "이성훈 LH사장 \"주택공급 재원 조달 무리 없어…재원 다변화 정부 협의\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449484"
         }
       ]
     },
     {
       "code": "CN",
-      "count": 17,
+      "count": 21,
       "risk_level": "high",
       "articles": [
         {
-          "title": "[중국증시-마감] 美 AI 자금 우려·반도체 규제 경계에 하락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449255"
+          "title": "“안전은 기본, 원칙 지키며 위기 극복”",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334459"
         },
         {
-          "title": "세계금협회 \"내년 금값 최대 20% 상승 가능…中 수요가 변수\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449250"
+          "title": "中 희토류값 100배 폭등…엔비디아 AI칩 공급망까지 흔들리나",
+          "url": "https://n.news.naver.com/mnews/article/119/0003166334?sid=104"
         },
         {
-          "title": "미국 무역대표 \"한국 기업이 중국산 부품 '세탁'해 수출”",
-          "url": "https://n.news.naver.com/mnews/article/437/0000525224?sid=104"
+          "title": "미주항로 다시 큰 폭 하락…부산발 컨테이너 해상운임 내림세 지속",
+          "url": "https://n.news.naver.com/mnews/article/119/0003166331?sid=101"
         }
       ]
     },
     {
-      "code": "RU",
-      "count": 14,
+      "code": "SA",
+      "count": 13,
       "risk_level": "high",
       "articles": [
         {
-          "title": "India to broaden crude supply options as Hormuz risks reshape oil diplomacy",
-          "url": "https://www.hellenicshippingnews.com/india-to-broaden-crude-supply-options-as-hormuz-risks-reshape-oil-diplomacy/"
+          "title": "How Saudi Arabia’s Red Sea pipeline kept oil flowing through the Hormuz crisis",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnZjb1hoRTNjakRZcHNMQk00amZDaFFaMWpkWk83U2VNVTd0WWxfSndjYS1ROTRtMmF1SWZyY2stdzN6b09jVm51eEE5YkFHVExabjVBcjRZN1o2dG8ycldzNUxpd2EtQlJRRVNjT2RTYVVRcXQyUHl0TWxGLThxNDJOdXdYZUptbDlUWmVtZW9HSzRVWUVaZ01NcHdEMTFWMS1RTlhFUHVIendHeWloVWhSU0NURU5qSWRiY3ctbw?oc=5"
         },
         {
-          "title": "Ukrainian drones strike Russia’s Ust-Luga port again. A chemical plant in Veliky Novgorod catches fire.",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPa0Q2MlZZWkNMNE1iRmNsRk05NkpHWktycmN5RFc2X2FDNnc0dWVMQzhWdGxqb1FmMVpIUHAyOGF1TGhqbDBCZjh4RkVRNDlKVWpsOVlYLXFJempVYlhaSWlpZGhhV216ZGJkeTQ5eTVZc2ZpalB2dnRaVi1PMXo0QTBZNGk2eFJuNnZ1SGU0Q2J0UHF1V0RIOTNtT19fa3lnczBrN2xNYUV0VU9TbTR2TXp5LUp6X1lrcGNpU0YwVm0yZDAxZjlQOHp2bVVDOWkyUjFjd9IB2gFBVV95cUxQdTQwdlJWM0ZNWURlLS1SVDd5N0NfcnhUQzhqOGRnbVdNTllwcWllZmptS2NMOUw4Ym8xTl9JVFdlQm1qXzQ0LU9tSkZUSDcwOW9MZ0JjbzBWRW1xSUVXVnVqWmY0LVcxSzVLNWtibjh5SHIydmtCempieHhkcEJvV01aem1US2o4M1hDZmVGT0JHeURCTzdPalp0Z0JGUjJUNXhDSVc0NmFaMXF2MG9WQVJ5YjRZUEpBWndFQmt3X3pzYXFCWGlEY0JFUzY4SDVCbUh6WERGTGlnUQ?oc=5"
+          "title": "트럼프 \"후티, 이란처럼 자금난…2~3주 내 석유 비축분 바닥\"",
+          "url": "https://n.news.naver.com/mnews/article/421/0009344532?sid=104"
         },
         {
-          "title": "Russia reports strikes near the port of Ust-Luga and on an explosives plant in Novgorod – photos, video",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaTdFUk9aZHN3TkxlOXBvVTkwX0ljdWRhT2Z0dXd2VmJPOXlFb1hNWjBfSERrTUFuMk5JdFJzSWF4cy1kdEU1Nzg3Z19mZ0JINDBFYzd1ZFVkWjQ2SzJzOXJqazVOSmplTE5ONlRhQmhSRTgzMEdfYkl4N3drSjcwRzdxcDRyalJ1X01xM2l4bVBfTy1SdXN0YTVVZ2UtZzJtcXVUbE82QW9fb09JZkNaSmh5cFZMbHpyS1MwS0hybjNab05ZWENQOXliM2MwUjlueGfSAdcBQVVfeXFMT2NjVnhoUjlNSTVIQV9SOElaeVAzQmZSTFpQMzd0UkJFQ0FBejZfbFUtMkUwZ1RyNVAwQXpyUjZJdnUtOVNQSWEwZWhnNkpWS1N6bGppdGN0c2xXbEFEczd5blJUSU5xNVdZel9VMjR3VDZ5ZTlIWWJGV2NLRTRaeHM2a2NrNWlQbDFnRzJoa2puOUJJdGlnVlpPbG5USHNybFJSS2lyd0szcEQ4Q1Y3LWJfSjRwdXlGc0hqczhGblZNRTRyTGdRY0FxY2EtT2hHbVBOMG5BZHM?oc=5"
+          "title": "美 트럼프, 의회가 예산으로 이란전쟁 막으면 '거부권 행사'",
+          "url": "https://n.news.naver.com/mnews/article/014/0005619037?sid=104"
         }
       ]
     },
     {
       "code": "GB",
-      "count": 11,
+      "count": 12,
       "risk_level": "high",
       "articles": [
         {
-          "title": "North Europe and UK Port Congestion: What You Should Do Now",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE01T2g2VC1MejNyZmhsbGcxRUJEVHZnN09EbUlBbXpvbGZfRWdXTUlLY202eXpjY2ZHc2JXNWs2cWNLZEhrTWUxNzl3M2hVU3FMR0xRamdLMXhpaWdPOXd0QktGeFYta1lGVG02ZWhscWU4SlVLTGs3MU9TNA?oc=5"
+          "title": "Woman wins a shop rent-free for a year",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gnm01ygklo?at_medium=RSS&at_campaign=rss"
         },
         {
-          "title": "엔비디아 흔들리는데 금리 인상까지…AI 생태계 돈줄 마르나",
-          "url": "https://www.mt.co.kr/world/2026/12/11/2026121115043937421"
+          "title": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
+          "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/"
         },
         {
-          "title": "Corn Prices Fall as USDA Cuts Ukraine Exports, 11 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDEyNEY2bi1OMWEtWWZrYVJIWlg0Um85ei05TnY4aHByVnFNTV80OVlwLXFBcXI2d1ZDZVBETndOY1BmeGFxZl9EdkgxLXNhSXFnTWRFSUFyMXZNbFdXSmRZd1RLMnVXc3dWYU10ZFJpcHZvalhwYjBLSnFBaV90NXNjMlRwYUQxTkZETkQ3SVpjU0trMzI0aA?oc=5"
+          "title": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+          "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "흑해지역 상선 잇단 피격…해상운송 '불안'",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61487"
+        },
+        {
+          "title": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
+          "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/"
+        },
+        {
+          "title": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+          "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/"
         }
       ]
     },
     {
       "code": "IN",
-      "count": 10,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "국제유가, 美·이란 갈등 완화 기대에 2%대 하락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449225"
-        },
-        {
-          "title": "India to broaden crude supply options as Hormuz risks reshape oil diplomacy",
-          "url": "https://www.hellenicshippingnews.com/india-to-broaden-crude-supply-options-as-hormuz-risks-reshape-oil-diplomacy/"
-        },
-        {
-          "title": "I went inside an Amazon warehouse to see how robots and humans process online orders",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSksxSWRaRjBzMDlOYXc1OWRmNmtBSVE0TzFRblUxYWZBZnZwNEtKelFlUkNPVXNOWm14WDNKY3NiYktYUEFSeWhRX09MeEFNaC16bDUycUJXVHFhNk1qSGZZVU51U2FEZno5eXVVYU5jOTF5YlI4Nkt2VUNUVXJLYTNOS2dMaUpHalFpV2dwbHVpcjlzLVZoNE1WZ9IBogFBVV95cUxQSWFPbmZXbUJlUlBIbTc2OExJOGNXLUp6T1lLc2stWDJpWHRLc0VTYnNtRzk1eS0ybDg0bm8yUFdONXZ4VVJqSmE5cGtLUzFsZU80aGdhQVp6X2YwMnFyRVVwbVpPdEFEcDhLczJEOEtlR1c0RnFTTXFUbEk1dXIyTnVCWW1ocHBXQjZrLWJHNDdQX0I2cHhCdUtCWVR5ek9fZGc?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "UA",
       "count": 7,
       "risk_level": "high",
       "articles": [
         {
-          "title": "Corn Prices Fall as USDA Cuts Ukraine Exports, 11 Dec 2026",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPbDEyNEY2bi1OMWEtWWZrYVJIWlg0Um85ei05TnY4aHByVnFNTV80OVlwLXFBcXI2d1ZDZVBETndOY1BmeGFxZl9EdkgxLXNhSXFnTWRFSUFyMXZNbFdXSmRZd1RLMnVXc3dWYU10ZFJpcHZvalhwYjBLSnFBaV90NXNjMlRwYUQxTkZETkQ3SVpjU0trMzI0aA?oc=5"
+          "title": "WTI 선물, 이란의 쿠웨이트 주둔 미군 드론 통신센터 공격 소식에 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449505"
         },
         {
-          "title": "전쟁 5주년 앞둔 우크라, 내년 국방비만 '143조 원'… 역대 최대",
-          "url": "https://n.news.naver.com/mnews/article/469/0000970815?sid=104"
+          "title": "QatarEnergy Cuts 2027 LNG Supply to Top Indian Buyer by a Third",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-14/qatarenergy-cuts-2027-lng-supply-to-top-indian-buyer-by-a-third"
         },
         {
-          "title": "유가 내렸는데 연준은 왜 물가 걱정할까…공급 과잉·중동 리스크 줄다...",
-          "url": "https://n.news.naver.com/mnews/article/215/0001275822?sid=101"
+          "title": "정년퇴직 앞둔 동료 차도로 밀쳐 숨졌는데 \"기억 안나\"…50대 남성 구속",
+          "url": "https://www.mt.co.kr/society/2026/12/14/2026121419124887738"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "美 트럼프, 의회가 예산으로 이란전쟁 막으면 '거부권 행사'",
+          "url": "https://n.news.naver.com/mnews/article/014/0005619037?sid=104"
+        },
+        {
+          "title": "트럼프, 대이란 군사작전 제한시 거부권 행사 시사(종합)",
+          "url": "https://n.news.naver.com/mnews/article/003/0014382608?sid=104"
+        },
+        {
+          "title": "트럼프, G20 '외교 쇼' 구상 삐걱…주요국 불참·무역합의 난망",
+          "url": "https://n.news.naver.com/mnews/article/008/0005455022?sid=104"
         }
       ]
     },
     {
       "code": "TW",
-      "count": 6,
+      "count": 5,
       "risk_level": "high",
       "articles": [
         {
-          "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449260"
+          "title": "AI 거품 붕괴 땐 ‘세계 GDP 1.7조 달러 증발’...한국·대만 경제에 최...",
+          "url": "https://www.betanews.net/article/view/beta202612140179"
         },
         {
-          "title": "대만 가권지수, AI 투자 우려에 5% 넘게 급락(상보)",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449236"
+          "title": "[올댓차이나] 대만 증시, 美 반도체주 강세에 반등 마감…0.58%↑",
+          "url": "https://n.news.naver.com/mnews/article/003/0014382798?sid=104"
         },
         {
-          "title": "시진핑, 13일부터 4일간 방미...트럼프와 올해 4번째 정상회담",
-          "url": "https://www.ajunews.com/view/20261211161433273"
+          "title": "AI 거품 붕괴 땐 세계 GDP 2250조원 증발…“한국·대만 직격탄”",
+          "url": "https://news-s.kr/view.html?id=L2612141056521b58"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Black Sea Drone Strikes Hit Two Ships Sailing Dark to Russia",
+          "url": "https://www.hellenicshippingnews.com/black-sea-drone-strikes-hit-two-ships-sailing-dark-to-russia/"
+        },
+        {
+          "title": "Ukraine war threatens Black Sea trade as Russian territorial gains slow",
+          "url": "https://www.hellenicshippingnews.com/ukraine-war-threatens-black-sea-trade-as-russian-territorial-gains-slow/"
+        },
+        {
+          "title": "전남광주시, ‘통상닥터제’ 확대·개편…지역기업 수출 지원 나선다",
+          "url": "https://n.news.naver.com/mnews/article/081/0003708658?sid=102"
         }
       ]
     },
     {
       "code": "JP",
-      "count": 6,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "[亞증시-종합] 美 AI주 급락 여파에 일제히 하락…臺 5%대↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449260"
-        },
-        {
-          "title": "[도쿄증시-마감] 미국발 AI 투자 불안에 닛케이 4% 가까이 급락",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449252"
-        },
-        {
-          "title": "[모닝 리포트] \"달바글로벌, 수익성 개선에 목표가 상향\"",
-          "url": "https://www.newspim.com/news/view/20261211000076"
-        }
-      ]
-    },
-    {
-      "code": "DE",
       "count": 3,
       "risk_level": "medium",
       "articles": [
         {
-          "title": "세계의 모범이었던 유럽, 어쩌다 복합 위기에 직면했나",
-          "url": "https://news.mtn.co.kr/article/2026121115363416071"
+          "title": "日 10월 산업생산 확정치 전월비 1.4%↓…예비치 1.6%↓ 상회(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449481"
         },
         {
-          "title": "'파업 철회에도 직장폐쇄' 독일계 물류기업",
-          "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238198"
+          "title": "일본 다배출 기업 탄소배출량 5.6% 감소…제조업 감축분 67%는 생산활동...",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31120"
         },
         {
-          "title": "German exports fall more than expected in October",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSm1rRVlURXY0V3kwdGE1Q2JtcWZfU21qYlV3bzExYUhEa1hUVXhzaEJGalRkZC10SUpVSTE3VDRfM0FxWHFLNXo1S1dVOXZNejdPYWJRU0NqZHRqdXRxR213M2pXZUlCaW13MjFVU2t6UEM0QkttU2Z2RzJ6cE0xS3lQcjFtMTg5eFpDZHRnNGxhR1ZuUkRzU09R?oc=5"
+          "title": "전일본공수, 국제선 유류할증료 역대 최고 수준으로 인상",
+          "url": "https://n.news.naver.com/mnews/article/001/0016498418?sid=104"
         }
       ]
     },
@@ -253,27 +234,12 @@
       "risk_level": "medium",
       "articles": [
         {
-          "title": "코스피 '매도 사이드카' 울렸는데…8% 치솟은 '이 회사' [종목+]",
-          "url": "https://n.news.naver.com/mnews/article/015/0005364650?sid=101"
+          "title": "이미연 주베트남 대사, 하이퐁시 당서기와 면담…양국 협력 강화 지속",
+          "url": "https://n.news.naver.com/mnews/article/014/0005618938?sid=100"
         },
         {
-          "title": "하나證 “달바글로벌, 4분기 영업이익 73% 증가 전망…목표주가↑”",
-          "url": "https://www.etoday.co.kr/news/view/2659657"
-        }
-      ]
-    },
-    {
-      "code": "SG",
-      "count": 2,
-      "risk_level": "medium",
-      "articles": [
-        {
-          "title": "Nvidia’s China problem: A map through the indictments",
-          "url": "https://www.cnbc.com/2026/12/10/nvidias-china-problem.html"
-        },
-        {
-          "title": "[사설] 불법 환적·원산지 세탁 근절해야 한다",
-          "url": "https://www.viva100.com/article/20261209500639"
+          "title": "[단독] 반세기 만에 中 공군 거점된 베트남전 CIA 비밀 활주로 가보니",
+          "url": "https://n.news.naver.com/mnews/article/023/0004014984?sid=104"
         }
       ]
     },
@@ -283,12 +249,23 @@
       "risk_level": "low",
       "articles": [
         {
-          "title": "로테르담항, 수소배관 화재로 터미널 마비",
-          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61402"
+          "title": "Biofuel Bunker Snapshot: Rotterdam’s B30-VLSFO price gains on the week",
+          "url": "https://www.hellenicshippingnews.com/biofuel-bunker-snapshot-rotterdams-b30-vlsfo-price-gains-on-the-week/"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "국제유가, 4개월 만에 최저치서 반등…후티 반군 사우디 추가 공격 우려",
+          "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97618"
         }
       ]
     }
   ],
-  "total_crisis_countries": 16,
-  "generated_at": "2026-12-11T14:08:00Z"
+  "total_crisis_countries": 15,
+  "generated_at": "2026-12-14T13:04:26Z"
 }
