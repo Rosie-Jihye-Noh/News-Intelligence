@@ -1,0 +1,271 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 32,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "트럼프 \"이스라엘 총리, 이란 핵 문제에 강경…내주 방미\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449749"
+        },
+        {
+          "title": "[외환-마감] 外人 역대급 달러선물 매수·숏커버…1,340원대로 급등",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449733"
+        },
+        {
+          "title": "李 발언 끝나자… 트럼프 \"Very nice\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/16/2026121519415393093"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 26,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "트럼프 \"이스라엘 총리, 이란 핵 문제에 강경…내주 방미\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449749"
+        },
+        {
+          "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+          "url": "https://www.cnbc.com/2026/12/15/gas-diesel-oil-price-iran-strait-hormuz-ukraine-war.html"
+        },
+        {
+          "title": "부산오페라하우스 준공 2027년 3월로 연기…총사업비는 3970억원 그대로",
+          "url": "https://www.newstnt.com/news/articleView.html?idxno=734305"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 26,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "李 발언 끝나자… 트럼프 \"Very nice\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/16/2026121519415393093"
+        },
+        {
+          "title": "'AI 비서' 쇼핑 현실화, 생존 불안한 카드사",
+          "url": "https://www.mt.co.kr/finance/2026/12/16/2026121519365876774"
+        },
+        {
+          "title": "Kim Jung-kwan to discuss stalled Korea-U.S. shipbuilding project in Washington",
+          "url": "https://www.hellenicshippingnews.com/kim-jung-kwan-to-discuss-stalled-korea-u-s-shipbuilding-project-in-washington/"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 21,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "후티 \"사우디 6차례 공격…리야드 타워·정유시설·제다항 겨냥\"",
+          "url": "https://n.news.naver.com/mnews/article/421/0009347082?sid=104"
+        },
+        {
+          "title": "Breakwave Tanker Report 12.15.2026",
+          "url": "https://www.hellenicshippingnews.com/breakwave-tanker-report-12-15-2026/"
+        },
+        {
+          "title": "후티, 사우디 랜드마크 알 파이살리아 타워 재공격 주장",
+          "url": "https://n.news.naver.com/mnews/article/052/0002447335?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "李 발언 끝나자… 트럼프 \"Very nice\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/16/2026121519415393093"
+        },
+        {
+          "title": "[중국증시-마감] 경제지표 실망감에 약세",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449732"
+        },
+        {
+          "title": "China Fixed Investment Drops Further",
+          "url": "https://www.hellenicshippingnews.com/china-fixed-investment-drops-further/"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "李대통령, 믹타 정상회동…“다자무역체제 강화에 공동의 노력 집중”",
+          "url": "https://n.news.naver.com/mnews/article/081/0003709174?sid=100"
+        },
+        {
+          "title": "이 대통령, 믹타 정상들과 회동…“다자주의 강화·공급망 협력”",
+          "url": "https://n.news.naver.com/mnews/article/028/0002837050?sid=100"
+        },
+        {
+          "title": "李대통령, G20 계기 '믹타 회동'…\"다자주의 공조 강화\" 정상선언문 채...",
+          "url": "https://n.news.naver.com/mnews/article/421/0009347075?sid=100"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "UKMTO Reports Four Confirmed Ship Attacks in Strait of Hormuz on Monday: 13 outlets compared",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOGVvWGFvNEdxOFE0cEY4ZFVFeWpoNDNmRThnRzhocG1GMmVaMFBOQy14bFJCY3Z3dE5LeXl3S1d6UkNDN3A5d25VdHZiOFRxN0VjcGY2bXBJdlhMMEJLWlBWU3RLSjVrMDZvdGY3dzE0eVg3YTJ3am1KdUgzdFd0V3ZLdVZadS1UUTZTSlQ2SEFPME8tN19mVVMxeDdQM2FzenRRVDFYTXJHcDRLOTZQd3A4ZThDWkFwM3V2MS14S2pkRFExSmc?oc=5"
+        },
+        {
+          "title": "'대충격' 10대 女 유망주 상대로 범죄 혐의→뻔뻔히 현장 복귀라니, 도대체 무슨 일이... 유럽 축구계 '발칵'",
+          "url": "https://www.mt.co.kr/sports/2026/12/16/2026121517541792583"
+        },
+        {
+          "title": "Mis-sold car finance scheme scrapped - what happens now?",
+          "url": "https://www.bbc.co.uk/news/videos/c94gn1206y08o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "후티, 사우디 랜드마크 알 파이살리아 타워 재공격 주장",
+          "url": "https://n.news.naver.com/mnews/article/052/0002447335?sid=104"
+        },
+        {
+          "title": "사우디, 10년 만에 G20 의장국 복귀 유력…빈 살만 '탈석유' 성과 알린다",
+          "url": "https://www.ajunews.com/view/20261215204000522"
+        },
+        {
+          "title": "이란 혁명수비대, 쿠웨이트 미군 드론 통신센터 타격 주장…몇 주 만에...",
+          "url": "https://www.wikitree.co.kr/articles/1183517"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449737"
+        },
+        {
+          "title": "[도쿄증시-마감] AI·은행주 약세에 하루 만에 반락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449707"
+        },
+        {
+          "title": "Dukascopy Japan Reports Nearly Four-Hour MT4 Trading Disruption",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMGhfbE9Bbkd1Z2ltMFhIQlpPd0ZrS0lxbnVaZzBwcS1yM2FQMHExYUR5TVlmUFFtTFdBWnFtd0ttYU9nd2VvaDBTM2lTUDBsYVpiUzZZVlVoZnNLdk9iUXJJd2RkempsWjV2ZGw4RWIwOExBWXpiR3BEbm4tQVdzNy1rTEQwSTAwNzNfN29OaGVxSGdyZTF2WWV5YWVBYWlSaTExNQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "흑해지역 상선 잇단 피격…해상운송 '불안'",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61487"
+        },
+        {
+          "title": "Ukraine Strikes Russian Logistics Hubs and Drone Control Centers Across Three Regions",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhjZlE5U3Jkd2NNbFBoMFd6WjJaOVh2Sm0wOGJkZzZWZjFqTGFQM0IxaFU4YTdYYmZETnNnbW1OeGl1WkNSN1NaV0pBOFV6R0ZCTEFMZlNvMXI3UV81OW9pSzRHeHY3NkQxRkEyb3c1WVAwZkRSTzN6LWJvQUNlcEZhX3I3VEJIZ1hFc2ducnBCVXR0Z0pZT2xtN2RXVVRFR2JpLXJpUTZ4OXVlTkVMMUhIQ1F4RDZ3OVY3ZXRYOGF1aVo3TlljMkJYdVo?oc=5"
+        },
+        {
+          "title": "Ukrainian forces strike Russian logistics at three locations",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV2IxZXl0U250TE9wQjJ4MlRaUUFOUVRtV0lULXhYQVVtTVhWS3hpVEdWaXdDYS1QZ0p4U004WlQxcG9VZW5nWGMzWnc4OWg0d1FLVUpkajd1QmtNaFAzbTJOZ0R6MUtJSG8zbzltekEzMXBsQXFZSFhyTDN6NEljWndyLVQwM2hSSmxhbDczNFkyc3RZdFUyTlRwalV3UG00bnpoNTJFNFd1RjA3WnZZ0gG0AUFVX3lxTE5wa09NRnpIbDhxekNaVGJrY3drZ3BTc09fWV9kRWxlOFZKclJ4OEx1ejRpUjEtWTlneHRYNUZYcXZOXzBlRGdtZWVRTDJES2dPX01wSjRac2F2TlhqRjhrYmU1RnFCendUczdWaThlckdQakpPTHpKZm9kUG9ja3FybU1wdTBEb0hPZEM1MWdWa21YdjlYSkV2Q2lmWVFzYThmbElMMUtVY3BTcGpnRjlwWXpqYw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[亞증시-종합] 오라클 실적 발표에도 AI 과잉투자 우려 지속…臺 2%대 ↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449737"
+        },
+        {
+          "title": "관세·우크라전·AI 규제… G20, 생중계 내내 난타전",
+          "url": "https://n.news.naver.com/mnews/article/023/0004015630?sid=104"
+        },
+        {
+          "title": "[올댓차이나] 대만 증시, 美 반도체주 강세에 반등 마감…0.58%↑",
+          "url": "https://n.news.naver.com/mnews/article/003/0014382798?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "유럽증시, 은행·에너지 동반 약세에 나흘 연속 하락… 독일 투자심리지...",
+          "url": "https://www.newspim.com/news/view/20261216000039"
+        },
+        {
+          "title": "하파그로이드, 25척 규모 ‘New ZIM’ 설립 추진",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58404"
+        },
+        {
+          "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+          "url": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+          "url": "https://www.cnbc.com/2026/12/15/g20-summit-putin-trump-russia-ukraine-war.html"
+        },
+        {
+          "title": "Ukraine Strikes Russian Logistics Hubs and Drone Control Centers Across Three Regions",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPXzhjZlE5U3Jkd2NNbFBoMFd6WjJaOVh2Sm0wOGJkZzZWZjFqTGFQM0IxaFU4YTdYYmZETnNnbW1OeGl1WkNSN1NaV0pBOFV6R0ZCTEFMZlNvMXI3UV81OW9pSzRHeHY3NkQxRkEyb3c1WVAwZkRSTzN6LWJvQUNlcEZhX3I3VEJIZ1hFc2ducnBCVXR0Z0pZT2xtN2RXVVRFR2JpLXJpUTZ4OXVlTkVMMUhIQ1F4RDZ3OVY3ZXRYOGF1aVo3TlljMkJYdVo?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "[컴업 2026] 모디전스비전, 싱가포르 노달과 맞손…피지컬 AI 비전·모션...",
+          "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/15/2026121580164.html"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "Enhancing traffic order and safety and combating congestion in the new situation.",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZFZNa2RpYjVXdWtvLWtBMURLckE1R2czeDdaYUt3NGZfdHpXaFZrbU0yd3FVVlVSdWNHdGRrWS0yd012OF8zcmhUdWJ6Zkl4c1pBT2FCYkM1TndycTdfdzVkaWlnWERldGlrbjN1QkwwZ2JqbTVwZy0tNkRJeE1nZHBGSVozc2xHdDlFUVVka0ZoQVZuR0tUbHlUSkc2TDFMeEVKQ214ZVByeGM?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 15,
+  "generated_at": "2026-12-15T18:53:18Z"
+}
