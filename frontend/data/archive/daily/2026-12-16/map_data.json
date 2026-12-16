@@ -1,0 +1,286 @@
+{
+  "countries": [
+    {
+      "code": "KR",
+      "count": 30,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "해기사협회, 선원관리 전문서적 발간",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334501"
+        },
+        {
+          "title": "긴박하게 돌아가는 한은 분위기…블라인드에 지방이전 성토 글만 수십개",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449931"
+        },
+        {
+          "title": "한은 이전 논란부터 삼전 DX부문 임원 연봉 동결까지 이시각 주요뉴스",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449926"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 29,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "\"전 세계 AI 사이버 공격 피해, 악화일로…1년 새 7배 폭증\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449938"
+        },
+        {
+          "title": "피치 \"美·이란 긴장 완화로 지정학 위험 줄어들 것\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449925"
+        },
+        {
+          "title": "반도체 두고 우려 쏟아졌던 금통위…\"사이클 조정 가능성 모니터링해야\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449924"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 24,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "피치 \"美·이란 긴장 완화로 지정학 위험 줄어들 것\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449925"
+        },
+        {
+          "title": "이란, 美 해상봉쇄에 군사 대응 예고…미군 함정 선제타격 가능성 시사",
+          "url": "https://www.ajunews.com/view/20261216200114501"
+        },
+        {
+          "title": "AI규제·종전 빠진 ‘도럴선언’… 엇박자만 드러낸 G20 [G20 정상회의 폐...",
+          "url": "https://n.news.naver.com/mnews/article/022/0004183621?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 24,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "뉴노멀 ‘전쟁 장기화’… 평균 27년 “살해·굶주림 약자 집중”",
+          "url": "https://n.news.naver.com/mnews/article/005/0001891670?sid=104"
+        },
+        {
+          "title": "[마이애미 G20]회원국 남아공 배제 정상회의 G20 맞아? 왜 빠졌나",
+          "url": "https://n.news.naver.com/mnews/article/003/0014387220?sid=104"
+        },
+        {
+          "title": "Middle East latest: Saudi air defences intercept Houthi missile fired towards Riyadh",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 20,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[중국증시-마감] 미·중 정상회담 속 하락…반도체주 ↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449951"
+        },
+        {
+          "title": "Trump eyes deal with Xi to send US oil to China for refining",
+          "url": "https://www.hellenicshippingnews.com/trump-eyes-deal-with-xi-to-send-us-oil-to-china-for-refining/"
+        },
+        {
+          "title": "Coal Hovers Over Three-Year High",
+          "url": "https://www.hellenicshippingnews.com/coal-hovers-over-three-year-high/"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "뉴노멀 ‘전쟁 장기화’… 평균 27년 “살해·굶주림 약자 집중”",
+          "url": "https://n.news.naver.com/mnews/article/005/0001891670?sid=104"
+        },
+        {
+          "title": "[아시아라운드업 20261216] 시진핑 \"AI, 부유한 국가 전유물 돼선 안돼\"",
+          "url": "http://kor.theasian.asia/archives/425960"
+        },
+        {
+          "title": "원달러 환율 1344.4원에 마감…22.1원 올라",
+          "url": "https://www.junggi.co.kr/news/articleView.html?idxno=38916"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "\"전 세계 AI 사이버 공격 피해, 악화일로…1년 새 7배 폭증\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449938"
+        },
+        {
+          "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+          "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+        },
+        {
+          "title": "BYD Warns of Hit From Higher UK Tariffs on Chinese EVs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-16/byd-warns-of-hit-from-higher-uk-tariffs-on-chinese-evs"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "BPA, 항만검수원 안전 위한 발광 안전밴드 시범 도입",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324097"
+        },
+        {
+          "title": "Baltic Exchange and MCX bring freight derivatives training to Mumbai",
+          "url": "https://www.hellenicshippingnews.com/baltic-exchange-and-mcx-bring-freight-derivatives-training-to-mumbai/"
+        },
+        {
+          "title": "BPA, 「발광밴드」로 항만검수원 안전 지킨다",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334483"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "부천 자유시장에서 만나는 근현대사",
+          "url": "https://n.news.naver.com/mnews/article/047/0002539798?sid=104"
+        },
+        {
+          "title": "항만 산업 덮친 '해킹' 공포…부품 국산화, 해결책 될까",
+          "url": "https://n.news.naver.com/mnews/article/629/0000562328?sid=101"
+        },
+        {
+          "title": "유가 내리자 1월 유류할증료 하락…뉴욕 왕복 24만1천800원↓",
+          "url": "https://n.news.naver.com/mnews/article/001/0016503069?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+          "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+        },
+        {
+          "title": "미·중·러 입김에 휘둘린 G20… 핵심 현안 비켜간 ‘도럴선언’",
+          "url": "https://n.news.naver.com/mnews/article/082/0001412176?sid=104"
+        },
+        {
+          "title": "뉴노멀 ‘전쟁 장기화’… 평균 27년 “살해·굶주림 약자 집중”",
+          "url": "https://n.news.naver.com/mnews/article/005/0001891670?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Latest Oil Market News and Analysis for Dec. 16",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16"
+        },
+        {
+          "title": "Death toll from Ukraine’s strike on the Russian port city of Taganrog rises to 17, Rostov Governor Yury Slyusar says",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxObnh2d2xZd3B0MHEySW53VDZkVHktNXlNVlJwaHh1ejl3azI5ei02eUtnTHF4NTVUVFZFZzlYNXJjVkctcUVGREtUamJYVUFSWkpjWTluYWp5ZzJPd0dKdkJSd3lWLUlkcG9maFBSUlhvUFk4MFItR2U4TU51YUtadmw4Y1FxdmZrZEF3LV9YZkE3a2dfRC1RVE1PS1VKVmdHbnZUV2VYMTBOQjVURFpPd1I0eUdnajlZaHNaaGprUzNzV0hBYzJRZUdsNGpUZkl4Z19jYThNWHBVYlRuaWJlYVE4dkVnMFnSAewBQVVfeXFMUHVvZGhYaUpkVmltQzBwdThFYXJMWGpNcWV5clhWeElGZUg1RjluMHh4RmI5al84NE93RHVaOVpndm1MNXZhUUpBaWpFMDRRUmR6R3J0VVJ4cURwUnRKMm95b2VCU2NEYzFzdjJTSXdYU0xnYWtTeVRWdUVUQTB4UnEzLU1USFNPYlZyMnE1Tnh5aTZYS3VFVF9QdVcyeE5nYmNxSU90T3pWSkhIZnRLUkFsZGlzbnJnUGZTZjNycVc1WWxfY0ExdlJwMXFnSGxsNzM4Wk1zVFp6TXFJUkNsVU9qZHNXbXA4eXlteko?oc=5"
+        },
+        {
+          "title": "흑해지역 상선 잇단 피격…해상운송 '불안'",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61487"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "시진핑 \"상호 핵심이익 존중\"…트럼프 \"반도체 수출 확대 의향\"(종합)",
+          "url": "https://n.news.naver.com/mnews/article/003/0014388136?sid=104"
+        },
+        {
+          "title": "[올댓차이나] 대만 증시, 美 반도체주 강세에 반등 마감…0.58%↑",
+          "url": "https://n.news.naver.com/mnews/article/003/0014382798?sid=104"
+        },
+        {
+          "title": "\"AI 거품 터지면 한국 직격탄\"…2027 세계경제 뒤흔들 8대 위험은?",
+          "url": "https://n.news.naver.com/mnews/article/003/0014381464?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "부산항, 개항 150년 만에 컨테이너 2500만TEU 돌파",
+          "url": "https://n.news.naver.com/mnews/article/629/0000562460?sid=102"
+        },
+        {
+          "title": "국제유가 하락에 내년 1월 국제선 유류할증료 8단계 인하...여객 수요 확...",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=571535"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "하파그로이드, 25척 규모 ‘New ZIM’ 설립 추진",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58404"
+        },
+        {
+          "title": "One year with Kuehne + Nagel – looking forward to (AI-driven) 2027",
+          "url": "https://theloadstar.com/one-year-with-kuehne-nagel-looking-forward-to-ai-driven-2027/"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "카타르·UAE, 호르무즈 위기 속 LNG 시장점유율 방어 총력…우회 물류 확...",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206224"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "美·베트남 무역협상 타결…고율 관세 우려 던 삼성·LG",
+          "url": "https://www.ajunews.com/view/20261216080457813"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 16,
+  "generated_at": "2026-12-16T11:22:33Z"
+}
