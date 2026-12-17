@@ -1,0 +1,309 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 25,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "美 노동소득 비중 '사상 최저'…\"주가 급락, 침체 뇌관 될 수도\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450098"
+        },
+        {
+          "title": "예측 플랫폼, \"비트코인, 10만달러보다 2만5천달러 먼저 간다\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450088"
+        },
+        {
+          "title": "10년 국채선물 반빅 하락…증시 강세·美 금리 참고",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450084"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 25,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "이주열·이창용·신현송…한은 지방이전에 '3代 총재' 결집",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450086"
+        },
+        {
+          "title": "“내항선원 비과세 확대 꼭 이룰 것”",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334509"
+        },
+        {
+          "title": "[전국 주요 신문 사설](17일 석간)",
+          "url": "https://n.news.naver.com/mnews/article/001/0016505374?sid=110"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 23,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Iran widens attacks on shipping as regional oil exports prove resilient",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE04OFJXcERJalF6RUpCZ05CTEkxaklfbUpZM2d3SUtTVkdueW41Ty1OeEhpRWVOUFR5bFpQNmJUV0V6Skludm9USXlENl9IZmNIT3c?oc=5"
+        },
+        {
+          "title": "[일본 특징주] 엑슨모빌, 140억달러 파푸아뉴기니 LNG 사업 승인",
+          "url": "https://www.newspim.com/news/view/20261217000783"
+        },
+        {
+          "title": "[국제금융 브리핑] 미중 정상, 반도체 협력 합의...미 소매판매 컨트롤...",
+          "url": "https://www.tokenpost.kr/news/economy/456793"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 21,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "예멘 후티군, 사우디 국내 자잔 지역의 발전소 공습 --사우디 연합군",
+          "url": "https://n.news.naver.com/mnews/article/003/0014388553?sid=104"
+        },
+        {
+          "title": "[2026결산] 연합뉴스 선정 10대 국제뉴스",
+          "url": "https://n.news.naver.com/mnews/article/001/0016503982?sid=104"
+        },
+        {
+          "title": "유조선 피격 호르무즈서 이라크·지부티까지…원유수출은 '견조'",
+          "url": "https://n.news.naver.com/mnews/article/001/0016503889?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 16,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "예멘 후티군, 사우디 국내 자잔 지역의 발전소 공습 --사우디 연합군",
+          "url": "https://n.news.naver.com/mnews/article/003/0014388553?sid=104"
+        },
+        {
+          "title": "[2026결산] 연합뉴스 선정 10대 국제뉴스",
+          "url": "https://n.news.naver.com/mnews/article/001/0016503982?sid=104"
+        },
+        {
+          "title": "유조선 피격 호르무즈서 이라크·지부티까지…원유수출은 '견조'",
+          "url": "https://n.news.naver.com/mnews/article/001/0016503889?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "12월 2주차 해외 ESG 핫클립",
+          "url": "https://www.impacton.net/news/articleView.html?idxno=31168"
+        },
+        {
+          "title": "Port of Leith moves closer to commercial-scale green hydrogen and e-methanol production",
+          "url": "https://container-news.com/port-of-leith-moves-closer-to-commercial-scale-green-hydrogen-and-e-methanol-production/"
+        },
+        {
+          "title": "OPINION: Ukraine Is Going to Win the War: Here’s How",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10aS0zdnZvcVkxVFJuaE1GOU85dHJUUGtPdnBnR1pRQ25VVzZLbWtpem9Pd0N2RHAzSlBFeXlJMFFsekhPZ2trY0ZXZnRTTHM?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[전국 주요 신문 사설](17일 석간)",
+          "url": "https://n.news.naver.com/mnews/article/001/0016505374?sid=110"
+        },
+        {
+          "title": "비트코인·엔비디아 동반 추락…2008년 금융위기의 악몽 재현되나",
+          "url": "http://coinreaders.com/279397"
+        },
+        {
+          "title": "“한국서도 중국산 찾는다는데”…유럽 공장 문 닫을 위기 몰아넣은 ‘...",
+          "url": "https://n.news.naver.com/mnews/article/011/0004693856?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 11,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Drought Risks Hit India Bank Stocks as Nifty’s Record Bid Stalls",
+          "url": "https://www.bloomberg.com/news/newsletters/2026-12-17/drought-risks-hit-india-bank-stocks-as-nifty-s-record-bid-stalls"
+        },
+        {
+          "title": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNmJhZEIycm96YkZCQzY4dUpWSGx1amQ3bHlzWHRrMUtXOENPOE9aU0FEZVplN0Z3SzFkU2ladDFYZmlYaXlRODR2WVNKRzNueFVzaUVDVElvdmVYVjFrM3J6LWxKZFBORDA1eThNZkdBVTVnR3R6QThUNGRRdUJSZTFFVWREdlJpWnAyQW1KdHEzTVczUkFxMlU3aWI2U3JfejNVTHk4bDAzMUtpWHpuejBGMk1WTjd1N0R6dGkyWEdEaGM3cWxvWnptRlZzWUgwUEhhTlRkcEl1dHViUVBPSlRzRDZuMEZVZlhudDROR2NIckJHeWt5VmtkONIBgAJBVV95cUxQRGsxMEY2TG5iUGg0Q3BiTFdQN2xESEdKc2ZWcTVPMTdYc1lkZFpOSGNLdWdGOTZ6Ul9VZE1QOUI4VHg2M2ZDdFZNODF4dnNCbnFMSmVlemIxaWwwekxTbkNJWi1IMHNnRTNGQm9GcVV6WmJaTC16RjN0OV9PTEVXRTNEVmt3MkZ3bmpwYW01ZG5Dd08teXJqR1c3VEsxUkwtbXo3Z2Rxb0NkRE5RNzNsdTM1OTU1QnZBeUpVN0lmajRULXlrZlhOZHdpbUVJNnFmUHFvOTFIYUNJclljVXlCbUcybHNvS0lkcUlyaVlsdi1tQVNCQnd4dGdLQTdfUEtT?oc=5"
+        },
+        {
+          "title": "美 긴축 우려에 달러 강세…원·달러 환율 1350원대 초반 등락",
+          "url": "https://www.ajunews.com/view/20261217090821118"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'우주고속도로' 확장…2035년 재사용기술로 5대 우주강국 도약",
+          "url": "https://www.mt.co.kr/tech/2026/12/17/2026121712594415362"
+        },
+        {
+          "title": "OPINION: Ukraine Is Going to Win the War: Here’s How",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE10aS0zdnZvcVkxVFJuaE1GOU85dHJUUGtPdnBnR1pRQ25VVzZLbWtpem9Pd0N2RHAzSlBFeXlJMFFsekhPZ2trY0ZXZnRTTHM?oc=5"
+        },
+        {
+          "title": "Russian oil output faces further decline; sanctions squeeze producers",
+          "url": "https://www.hellenicshippingnews.com/russian-oil-output-faces-further-decline-sanctions-squeeze-producers/"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[일본 특징주] 엑슨모빌, 140억달러 파푸아뉴기니 LNG 사업 승인",
+          "url": "https://www.newspim.com/news/view/20261217000783"
+        },
+        {
+          "title": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average"
+        },
+        {
+          "title": "한국산 자동차 부품, EU서 ‘브레이크’",
+          "url": "https://n.news.naver.com/mnews/article/021/0002840747?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'우주고속도로' 확장…2035년 재사용기술로 5대 우주강국 도약",
+          "url": "https://www.mt.co.kr/tech/2026/12/17/2026121712594415362"
+        },
+        {
+          "title": "Russian oil output faces further decline; sanctions squeeze producers",
+          "url": "https://www.hellenicshippingnews.com/russian-oil-output-faces-further-decline-sanctions-squeeze-producers/"
+        },
+        {
+          "title": "뉴노멀 ‘전쟁 장기화’… 평균 27년 “살해·굶주림 약자 집중”",
+          "url": "https://n.news.naver.com/mnews/article/005/0001891670?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "문정우 금산군수, 농어촌 기본소득 선정·베트남 인삼 교류 성과 설명",
+          "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=927471"
+        },
+        {
+          "title": "문정우 금산군수 \"기본소득으로 민생 살리고, 베트남 수출로 지역경제 ...",
+          "url": "https://n.news.naver.com/mnews/article/629/0000562745?sid=102"
+        },
+        {
+          "title": "문정우 금산군수, 베트남 성과 보따리… \"내년 호찌민서 인삼축제\"",
+          "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419670"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Fresh Ship Attacks Rock UAE! Fujairah Faces New Threat As Gulf Shipping Crisis Explodes",
+          "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNNmJhZEIycm96YkZCQzY4dUpWSGx1amQ3bHlzWHRrMUtXOENPOE9aU0FEZVplN0Z3SzFkU2ladDFYZmlYaXlRODR2WVNKRzNueFVzaUVDVElvdmVYVjFrM3J6LWxKZFBORDA1eThNZkdBVTVnR3R6QThUNGRRdUJSZTFFVWREdlJpWnAyQW1KdHEzTVczUkFxMlU3aWI2U3JfejNVTHk4bDAzMUtpWHpuejBGMk1WTjd1N0R6dGkyWEdEaGM3cWxvWnptRlZzWUgwUEhhTlRkcEl1dHViUVBPSlRzRDZuMEZVZlhudDROR2NIckJHeWt5VmtkONIBgAJBVV95cUxQRGsxMEY2TG5iUGg0Q3BiTFdQN2xESEdKc2ZWcTVPMTdYc1lkZFpOSGNLdWdGOTZ6Ul9VZE1QOUI4VHg2M2ZDdFZNODF4dnNCbnFMSmVlemIxaWwwekxTbkNJWi1IMHNnRTNGQm9GcVV6WmJaTC16RjN0OV9PTEVXRTNEVmt3MkZ3bmpwYW01ZG5Dd08teXJqR1c3VEsxUkwtbXo3Z2Rxb0NkRE5RNzNsdTM1OTU1QnZBeUpVN0lmajRULXlrZlhOZHdpbUVJNnFmUHFvOTFIYUNJclljVXlCbUcybHNvS0lkcUlyaVlsdi1tQVNCQnd4dGdLQTdfUEtT?oc=5"
+        },
+        {
+          "title": "[국제금융 브리핑] 미중 정상, 반도체 협력 합의...미 소매판매 컨트롤...",
+          "url": "https://www.tokenpost.kr/news/economy/456793"
+        },
+        {
+          "title": "카타르·UAE, 호르무즈 위기 속 LNG 시장점유율 방어 총력…우회 물류 확...",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206224"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "쌍용건설 싱가포르 우드랜드종합병원, 'Green Frontiers Award'서 수상",
+          "url": "http://www.popcornnews.net/news/articleView.html?idxno=144534"
+        },
+        {
+          "title": "부산항, 개항 150년 만에 컨테이너 2500만TEU 돌파",
+          "url": "https://n.news.naver.com/mnews/article/629/0000562460?sid=102"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "한국산 자동차 부품, EU서 ‘브레이크’",
+          "url": "https://n.news.naver.com/mnews/article/021/0002840747?sid=104"
+        },
+        {
+          "title": "Small parcel tax the death warrant for French cargo airport",
+          "url": "https://theloadstar.com/small-parcel-tax-the-death-warrant-for-french-cargo-airport/"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "중국 경제 보복 전략 바뀌었다…광범위한 제재와 정밀 타격 병행",
+          "url": "https://www.tokenpost.kr/news/economy/456831"
+        },
+        {
+          "title": "[올댓차이나] 대만 증시, 美 반도체주 강세에 반등 마감…0.58%↑",
+          "url": "https://n.news.naver.com/mnews/article/003/0014382798?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "하파그로이드, 25척 규모 ‘New ZIM’ 설립 추진",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58404"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 17,
+  "generated_at": "2026-12-17T05:04:34Z"
+}
