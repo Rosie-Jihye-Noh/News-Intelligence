@@ -1,0 +1,313 @@
+{
+  "countries": [
+    {
+      "code": "SA",
+      "count": 35,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "이란 \"중동 외 미국 자산도 공격 가능\"...후티·사우디 교전 격화",
+          "url": "https://n.news.naver.com/mnews/article/052/0002449700?sid=104"
+        },
+        {
+          "title": "“후티 드론, LPG 회사 공격”…이스라엘은 반정부 시위",
+          "url": "https://n.news.naver.com/mnews/article/056/0012317152?sid=104"
+        },
+        {
+          "title": "사우디 연합군 “후티 드론이 제다 LPG 업체 공격”…후티는 송유관 펌...",
+          "url": "https://www.wikitree.co.kr/articles/1184976"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 28,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "인천해사고·KR, 해기교육 협력 업무협약",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58438"
+        },
+        {
+          "title": "KIC, 재난·재해 구호금 1억원 사전 기탁…이재민 신속 지원",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450585"
+        },
+        {
+          "title": "조정희 KMI원장-융합적 접근방식으로 해운·물류 연구",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58435"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 27,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "\"무료배달 사라지면 주문 줄어”… 배달비 인상, 음식 자영업에 직격탄",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324181"
+        },
+        {
+          "title": "China Becomes Even More Dependent on US Ethane Due to Iran War",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/china-becomes-even-more-dependent-on-us-ethane-due-to-iran-war"
+        },
+        {
+          "title": "이란, 호르무즈 밖으로 공격 범위 확대...중동 밖 표적 노려",
+          "url": "https://n.news.naver.com/mnews/article/014/0005622262?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 26,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "비트코인 4만6천달러 붕괴…ETF 자금 유출·양자컴퓨터 우려 겹쳐",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450624"
+        },
+        {
+          "title": "[2027년 글로벌 원자재 전망] 공급 과잉에 유가 하락…金 장기적 반등 기대",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450609"
+        },
+        {
+          "title": "BCA \"연준, 1~2차례 인상 뒤 정책 전환…장기 금리 하락\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450605"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 25,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        },
+        {
+          "title": "IMAX on \"Dunesday\" Opening in APAC",
+          "url": "https://www.bloomberg.com/news/videos/2026-12-21/imax-on-dunesday-opening-in-apac-video"
+        },
+        {
+          "title": "마크로젠·큐리오시스 29%대 ↑…유전체·바이오 장비주 강세",
+          "url": "http://www.kjdaily.com/article.php?aid=1797825044695985276"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 14,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "靑 \"한은 이전, 국가신인도와 무슨 관련 있나…국가 시책 흔드는 시도\"",
+          "url": "https://www.mt.co.kr/politics/2026/12/21/2026122111214689080"
+        },
+        {
+          "title": "호르무즈 위기, 인도 에너지 공급망 재편…중동산 줄이고 미국산 LPG 확...",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206372"
+        },
+        {
+          "title": "40 Indian Seafarers Safe After Tanker Attacks Near Iraq, Red Sea",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWFp2ZkJmbnVaMFZxRzYxcURObGQ5eWdETU5OV18tMV9rN1IzWkg1M19nR29xelgzb3JrazZPNjhMYlo3WG01TDVsVlhvWHkzb0Z4VEdZRndQc0xKS0VJYjNVZXhicEk0bmthV1pQaVAxNTRzT0dBNi1WNmVjdVN6SUdPRDRBRkVKNXRqNnd3RzJWaGJYTlMtcEE3ajNwQkFjRW1vcTJEV2JadzVVYS1LeW9OQ0Q5aGPSAbwBQVVfeXFMTWJfWmM2alVVMVJIakdqQ1VPSUJ3dXNFSUNUTzZZeUw2YlJVbmJSNm9WWlRZd2lMNnBqN0dfemhFZVhEVTdsSmhibEVHNUVxekI0NDFsTDl2cWpTMWhkT2RsZzdQbGhnVTkyX2FkMTh4T2FuT1hmSGp6MXVqUThBLW9od0ljUHpHTGJteEVnQTBLaFhDVFllZ0NGVnkzcmJGWXBjNm5uZzBqVF9HNkE1a2JqOWN3blFVb3ZwXzk?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "이란, 호르무즈 밖으로 공격 범위 확대...중동 밖 표적 노려",
+          "url": "https://n.news.naver.com/mnews/article/014/0005622262?sid=104"
+        },
+        {
+          "title": "러시아에 우크라 절반 내주고 EU 와해…2040년 유럽의 미래?",
+          "url": "https://www.mt.co.kr/world/2026/12/21/2026122110540067836"
+        },
+        {
+          "title": "호르무즈 해협서 선박 2척 또 피격…이란 공격 빈도·범위 확대",
+          "url": "https://n.news.naver.com/mnews/article/421/0009356123?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "후티 반군, 사우디 가스시설 공격…홍해 긴장 고조",
+          "url": "https://n.news.naver.com/mnews/article/374/0000550433?sid=104"
+        },
+        {
+          "title": "후티, 사우디 LPG 시설 드론 공격⋯홍해 긴장 고조",
+          "url": "https://www.etoday.co.kr/news/view/2663135"
+        },
+        {
+          "title": "[N2 모닝 경제 브리핑-12월 21일] 美 증시, 기술株 강세에 3대지수 상승...",
+          "url": "https://www.news2day.co.kr/article/20261220500037"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "러시아에 우크라 절반 내주고 EU 와해…2040년 유럽의 미래?",
+          "url": "https://www.mt.co.kr/world/2026/12/21/2026122110540067836"
+        },
+        {
+          "title": "Russian Crude Exports Surge as Gulf Shipments Collapse, Reshaping Global Trade Flows",
+          "url": "https://www.hellenicshippingnews.com/russian-crude-exports-surge-as-gulf-shipments-collapse-reshaping-global-trade-flows/"
+        },
+        {
+          "title": "공장 폭발, 드론 공격, 전쟁기념비 훼손…유럽 흔드는 러시아 '그림자 ...",
+          "url": "https://n.news.naver.com/mnews/article/018/0006428322?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "\"엔 캐리 청산에도 엔화 약세…개입 없다면 달러-엔 180엔\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450620"
+        },
+        {
+          "title": "Japan Chip-Gear Stocks Fall on Worries Over US Export Curbs",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/japan-chip-gear-stocks-fall-on-concern-over-us-export-controls"
+        },
+        {
+          "title": "여객 늘어도 제주항공만 흑자···LCC 반등 변수는 유가",
+          "url": "https://www.sisajournal-e.com/news/articleView.html?idxno=425906"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        },
+        {
+          "title": "독일, 내년 855조 국채 발행…유로존 최대 발행국 전망",
+          "url": "https://n.news.naver.com/mnews/article/011/0004694942?sid=102"
+        },
+        {
+          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXZnU2FxV0dBQUR6MDZiZmxqQ2owZEpWMDNoWWR2S1VkNm1WOEtaVFVZUWdTWFJwRU9aY1BMOXpEbmRGckd5c1ozZWJ6N0sycmI1RFozQzJ1UWwwMmthRzhPS0VzY29vMndMaVVLRW5iZ3YtZWh5dGxKaURDendaVTd4SE9majhIWEhtb1NNOHIzZzDSAZMBQVVfeXFMTmdIRnFaYUdZdUNyVmp3VXhGcmlRYjhUWW1Vc3ZXMDk1V3IwWnpRVVpIVVloNEtWWi1zOXlLUGZVWFI2U1N0YW1hRnJDY0dMZDRnV3ZrbDJGOHMzVzZmUkVxSDVoZ1E1b2RuLWljb0lLRHREblRSeXBnYVcwUjVLN3FBLTc2MFF3clNCMzVKVGxLT2xV?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "\"프랑스 파리 갔다가 봉변?\" 관광객 발길 뚝...\"호텔 반값\" 할인 경쟁",
+          "url": "https://www.mt.co.kr/world/2026/12/21/2026122110221282696"
+        },
+        {
+          "title": "[글로벌 경제 이슈] 블룸버그 \"내년 AI 거품 꺼지면 한국경제 심각한 타...",
+          "url": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200077"
+        },
+        {
+          "title": "Wheat Prices Fall in Ukraine and France, 19 Dec 2026: EUR 0.105/kg FOB",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUy1UdXY4NktEZFFyMFJDRFhua1pSd1NXOVVXT3c0TTdJalZIQWc4bTdQNk5CUURhTzAwdWgwVHBMd2JrYmZaLWZLSjRWS2tXVktfRUt5Umk2cFd6ajdjWHZRREZGRTJXNlJ1bHZ3NXVJcUlsSlJSTVJ2ZXMtOFljZG5zalFmWU9KZWlGaXYxRGsxQ1k?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Wheat Prices Fall in Ukraine and France, 19 Dec 2026: EUR 0.105/kg FOB",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUy1UdXY4NktEZFFyMFJDRFhua1pSd1NXOVVXT3c0TTdJalZIQWc4bTdQNk5CUURhTzAwdWgwVHBMd2JrYmZaLWZLSjRWS2tXVktfRUt5Umk2cFd6ajdjWHZRREZGRTJXNlJ1bHZ3NXVJcUlsSlJSTVJ2ZXMtOFljZG5zalFmWU9KZWlGaXYxRGsxQ1k?oc=5"
+        },
+        {
+          "title": "Germany calls for 'safe sea routes' amid Ukraine, Iran wars",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNXZnU2FxV0dBQUR6MDZiZmxqQ2owZEpWMDNoWWR2S1VkNm1WOEtaVFVZUWdTWFJwRU9aY1BMOXpEbmRGckd5c1ozZWJ6N0sycmI1RFozQzJ1UWwwMmthRzhPS0VzY29vMndMaVVLRW5iZ3YtZWh5dGxKaURDendaVTd4SE9majhIWEhtb1NNOHIzZzDSAZMBQVVfeXFMTmdIRnFaYUdZdUNyVmp3VXhGcmlRYjhUWW1Vc3ZXMDk1V3IwWnpRVVpIVVloNEtWWi1zOXlLUGZVWFI2U1N0YW1hRnJDY0dMZDRnV3ZrbDJGOHMzVzZmUkVxSDVoZ1E1b2RuLWljb0lLRHREblRSeXBnYVcwUjVLN3FBLTc2MFF3clNCMzVKVGxLT2xV?oc=5"
+        },
+        {
+          "title": "EU hits Russia with more trade sanctions, but hauliers have concerns",
+          "url": "https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        },
+        {
+          "title": "'점점 물오른다!' 2경기 연속 공격P 양현준 향해 현지 호평 \"또 강력한 활약, 수비 괴롭혔다\"... 셀틱, 에버딘 3-0 완파",
+          "url": "https://www.mt.co.kr/sports/2026/12/21/2026122111092898553"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Nvidia customer Megaspeed could face further action in Singapore",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+        },
+        {
+          "title": "[기고]부산항, 양적 성장을 넘어 질적 성장으로",
+          "url": "https://n.news.naver.com/mnews/article/082/0001412593?sid=102"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[Q4 전망] 'Q3 영업익 34.5% 반등' 롯데쇼핑…\"Q4: 한파, 27Y 승부처는 내...",
+          "url": "https://www.economytalk.kr/news/articleView.html?idxno=426004"
+        },
+        {
+          "title": "Vietnam Seeks to Delay $13 Billion Long Thanh Airport to October 2027",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-21/vietnam-seeks-to-delay-13-billion-long-thanh-airport-to-october-2027"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "[글로벌 경제 이슈] 블룸버그 \"내년 AI 거품 꺼지면 한국경제 심각한 타...",
+          "url": "https://www.kbiznews.co.kr/news/articleView.html?idxno=200077"
+        },
+        {
+          "title": "[오늘의 아시아] 한미 마러라고 정상회담·미중 무역휴전 연장 협의·필...",
+          "url": "http://kor.theasian.asia/archives/426658"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 17,
+  "generated_at": "2026-12-21T04:38:04Z"
+}
