@@ -1,0 +1,282 @@
+{
+  "countries": [
+    {
+      "code": "SA",
+      "count": 47,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "호르무즈 통항선·사우디 석유시설 피격에 국제유가 상승",
+          "url": "http://www.e2news.com/news/articleView.html?idxno=337377"
+        },
+        {
+          "title": "Key Saudi Port Hit As Houthis Step Up Infrastructure Strikes",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNZG05cE1zVHpMS3FmTlRxbTlKT21ZQ2liVV8zZDhUSDRIY180SDhYbWFDMElzaHhkZktYZ2oyNVZHYnhxZ29lOV9JWVlkajNnTW05M0VCQjhzYmp3c3M3VHF3aTJ3TlhzNGFEd09rSjYwdW85WGV0QVhoZWJ4YjZmUFJEcFprOE9wUWVuVG50T3NSc3BwUUxXdDFIWGpmMnZkWllMZEVvb3Z1bzVyd1k4dlZvOEQ?oc=5"
+        },
+        {
+          "title": "One killed in Houthi strike on Saudi Arabia's Jazan industrial port",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlI1V2JTaEJCUzJOSmx6ek9NRHdnWS1sQkQ1WkFjWHpNb055Qm5OZDVHbXY3NHBzc0xtamg1eXRBcTVXQ19Hcjh1S3l5NzVqZzhiM294bVpaaG9PbHFqdDZkUmZwRTdpX0ltR2J0b25wX3lXRnF4ZXdiMXZSSFRFaU45T3pDV0R4NGxjQTR4N0EzVjdpaFdybldrZnfSAaoBQVVfeXFMUGdPOW9BUkdPZmtVTGxTVWtILWtObTlsSi1KOUxSX2FlcTdITmgzZDJxd0t6M2VPNnFhdVlDcDBmR0NUSWNKTWpVVEx6MzRjV3lpbWVwX2lvQ3FRR2g0UW1qQUl2LXY0Q1cxSF9NaEtsd2dYRXRVbVlCVmxPV01KVGg5TUZBN1ItOG5XUHFCak4wS3Ffa1RHU1E1bldvUnZOd1l2dFZDTXFxSUE?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 33,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "연준 가이던스 축소가 몰고 올 세계 채권 '나비 효과'",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450802"
+        },
+        {
+          "title": "뜨겁고, 강렬했던 ‘2026년 항공화물’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61587"
+        },
+        {
+          "title": "코스피, 美 반도체 규제 우려에 5200선 하회…'외국인·기관' 동반 매도",
+          "url": "https://www.newspim.com/news/view/20261222000825"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 28,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "연준 가이던스 축소가 몰고 올 세계 채권 '나비 효과'",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450802"
+        },
+        {
+          "title": "이란, 쿠웨이트 미군 기지 재차 공격…패트리엇 방공체계 겨냥",
+          "url": "https://n.news.naver.com/mnews/article/629/0000564319?sid=104"
+        },
+        {
+          "title": "트럼프 2기 최대 정치 위기…공화당 이탈에 MAGA 균열까지",
+          "url": "https://n.news.naver.com/mnews/article/079/0004222820?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 23,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "UPA, 사규 최적화로 준법경영 기틀 재정비",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334584"
+        },
+        {
+          "title": "\"정책·민간금융 협업으로 선박금융 확대해야\"",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334580"
+        },
+        {
+          "title": "[더벨]S2W, 한국마이크로소프트와 금융권 AI 보안 협력",
+          "url": "https://www.mt.co.kr/stock/2026/12/22/2026122214389667984"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 23,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "뜨겁고, 강렬했던 ‘2026년 항공화물’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61587"
+        },
+        {
+          "title": "코스피, 美 반도체 규제 우려에 5200선 하회…'외국인·기관' 동반 매도",
+          "url": "https://www.newspim.com/news/view/20261222000825"
+        },
+        {
+          "title": "美 규제 사정권 든 韓 반도체 장비 업계… 당장 타격 제한적이지만 긴장...",
+          "url": "https://n.news.naver.com/mnews/article/366/0001213313?sid=105"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 16,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "이란 “美 해상봉쇄 곧 돌파할 것”...국제유가는 등락 거듭하다 상승마...",
+          "url": "https://n.news.naver.com/mnews/article/021/0002841744?sid=104"
+        },
+        {
+          "title": "미, 사우디에 위성 탄도미사일 경보시스템 판매 승인",
+          "url": "https://n.news.naver.com/mnews/article/214/0001543676?sid=104"
+        },
+        {
+          "title": "이란, 쿠웨이트 미군기지 또 공격⋯중동 긴장 고조",
+          "url": "https://www.etoday.co.kr/news/view/2663939"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "중앙해양안전심판원, 해양사고 예방 교육자료 3개 외국어로 제공",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324228"
+        },
+        {
+          "title": "\"면세품 포기했어요\"…신세계면세점에 무슨 일이?",
+          "url": "https://n.news.naver.com/mnews/article/092/0002450593?sid=103"
+        },
+        {
+          "title": "\"석탄값 50% 급등에도 자원 마진 2% 추락…LX인터내셔널, 인니 쿼터 규제...",
+          "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307586"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "호르무즈 통항선·사우디 석유시설 피격에 국제유가 상승",
+          "url": "http://www.e2news.com/news/articleView.html?idxno=337377"
+        },
+        {
+          "title": "'전례 없던 EPL 퇴출' 맨시티 대위기, 유죄 판결→최종 징계 확정... '무려 1조 6500억' 허위 계약",
+          "url": "https://www.mt.co.kr/sports/2026/12/22/2026122210023550871"
+        },
+        {
+          "title": "EU, UK set to delay post-Brexit EV trade deal, averting January tariff hit",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQjNqQzFpTUFaVERhNTNxTFZZS2JmaDE3S1FWMUlzMmw3d21pYlFLRzVyTllmQ0hybG9NNFo4Qnk2blpJTFBZMGhuQmVWNVlGWnloWDVwa1Q3d0ZEbXpJZ1ZSMFYwb2t0WWZIM0NjMnM1MENKMzRmQnBXRUFxVzVBalR3?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "선거참패에 젠슨 황 사태, 내분까지…\"트럼프 정부 '데드 덕' 몰릴 수도...",
+          "url": "https://n.news.naver.com/mnews/article/055/0001412307?sid=104"
+        },
+        {
+          "title": "공장 폭발, 드론 공격, 전쟁기념비 훼손…유럽 흔드는 러시아 '그림자 ...",
+          "url": "https://n.news.naver.com/mnews/article/018/0006428322?sid=104"
+        },
+        {
+          "title": "[Who Is ?] 이승준 오리온 대표이사 사장",
+          "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454557"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "일본, 미 ‘반도체 수출통제법’ 촉각…자국 제조 장비 기업들에 불똥 ...",
+          "url": "https://n.news.naver.com/mnews/article/028/0002837997?sid=104"
+        },
+        {
+          "title": "중남미항로 결산/ 수요 증가에 서비스 개설 잇따라",
+          "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148765"
+        },
+        {
+          "title": "디지털 포워더 ‘포르토’ 파산 신청",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61573"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Recap 2026: Gulf war nearly triples LNG bunker prices before late-year retreat",
+          "url": "https://www.hellenicshippingnews.com/recap-2026-gulf-war-nearly-triples-lng-bunker-prices-before-late-year-retreat/"
+        },
+        {
+          "title": "Nvidia customer Megaspeed could face further action in Singapore",
+          "url": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html"
+        },
+        {
+          "title": "[기고]부산항, 양적 성장을 넘어 질적 성장으로",
+          "url": "https://n.news.naver.com/mnews/article/082/0001412593?sid=102"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "중앙해양안전심판원, 해양사고 예방 교육자료 3개 외국어로 제공",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324228"
+        },
+        {
+          "title": "“무역적자 못 참아”...EU, FTA 전수조사에 한국도 긴장 [글로벌 모닝 ...",
+          "url": "https://n.news.naver.com/mnews/article/011/0004695239?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "“트럼프·김정은 내년 만날 가능성 27%”…예측 AI 떴다 [팩플]",
+          "url": "https://n.news.naver.com/mnews/article/025/0003574296?sid=105"
+        },
+        {
+          "title": "[오늘의 아시아] 한미 마러라고 정상회담·미중 무역휴전 연장 협의·필...",
+          "url": "http://kor.theasian.asia/archives/426658"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "디지털 포워더 ‘포르토’ 파산 신청",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61573"
+        },
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "2027년 위기의 파고가 다가온다? 전 세계 초베스트셀러 '2027 세계대전망...",
+          "url": "https://n.news.naver.com/mnews/article/050/0000114791?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 16,
+  "generated_at": "2026-12-22T05:57:58Z"
+}
