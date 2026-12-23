@@ -1,0 +1,301 @@
+{
+  "countries": [
+    {
+      "code": "SA",
+      "count": 44,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Explainer: Saudi ports under new operational status",
+          "url": "https://container-news.com/explainer-saudi-ports-under-new-operational-status/"
+        },
+        {
+          "title": "Saudi Port threat puts Red Sea Shipping Costs in Focus",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5"
+        },
+        {
+          "title": "외국인 소폭 순매수-두산에너 등 에너지주 강세로 코스피 하락 간신히 ...",
+          "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=75164"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 42,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "'2차 공공기관 지방이전' 발표 뒤 국토부 홈페이지 접속 지연",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451051"
+        },
+        {
+          "title": "[한은 금안보고서] \"금리 100bp 오르면 생보사 킥스 14.7%p 하락\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451018"
+        },
+        {
+          "title": "[한은 금안보고서] \"금리 75bp 오르면 수도권 집값 11.3%↓\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451015"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 33,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "2027년 컨테이너 운임 25% 하락 전망…선박 운항 불확실성은 상존",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324241"
+        },
+        {
+          "title": "美 빅테크 회사채 쏠림 경고…신흥국 채권이 대안 될까",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451040"
+        },
+        {
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 33,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
+        },
+        {
+          "title": "기술유출 우려 막은 우시·시안 공장… 미국 규제·중국 추격 이중고",
+          "url": "https://www.mediapen.com/news/view/1146649"
+        },
+        {
+          "title": "美 반도체 中 수출규제에 동맹국도 반발… 日·네덜란드 “주권 침해”",
+          "url": "https://n.news.naver.com/mnews/article/366/0001213592?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 32,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "2027년 컨테이너 운임 25% 하락 전망…선박 운항 불확실성은 상존",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324241"
+        },
+        {
+          "title": "골드만삭스 \"국제유가, 단기적으로 오를 위험 더 커져\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451043"
+        },
+        {
+          "title": "트럼프 \"당장 이란 추가 공격 계획 없어\"…韓 청해부대 임무 확대 탄력...",
+          "url": "https://www.ajunews.com/view/20261223093620449"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 17,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "외국인 소폭 순매수-두산에너 등 에너지주 강세로 코스피 하락 간신히 ...",
+          "url": "http://www.babytimes.co.kr/news/articleView.html?idxno=75164"
+        },
+        {
+          "title": "日증시, AI·반도체주 약세에 하락 출발…에너지주는 강세",
+          "url": "https://n.news.naver.com/mnews/article/003/0014401490?sid=104"
+        },
+        {
+          "title": "중동 무력 격화에 국제유가 3주 만에 최고치",
+          "url": "https://n.news.naver.com/mnews/article/050/0000114827?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[북한, 체제를 움직이는 사람들]평양의 구로공단..그러나 왜 한강의 기...",
+          "url": "http://www.breaknews.com/1263245"
+        },
+        {
+          "title": "[북한, 체제를 움직이는 사람들]북한 주민은 어떻게 스스로 생존경제를...",
+          "url": "http://www.breaknews.com/1263230"
+        },
+        {
+          "title": "트럼프 \"당장 이란 추가 공격 계획 없어\"…韓 청해부대 임무 확대 탄력...",
+          "url": "https://www.ajunews.com/view/20261223093620449"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "Saudi Port threat puts Red Sea Shipping Costs in Focus",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWVVFSndGd20wSmdDSm5zRFVtZ1VrV3JUdGRaU3Flc1FpTVdhMkRkVG1tMzR2U3Vtenpld1RGTlJXOGQyaWxnb1ZaOGdhM3lHZHlJRzQ3VU4tWUFpMXNaTEUxS2hGTDZOUFpVSF9yVURrZmRMT2ZmaTZqaVpUQ3Vpbko1N2dWdlEzR2Y4SDBDeEFpbDVPMXR1V0NvMWQtQ045OVBIa3MxTERxcGtF?oc=5"
+        },
+        {
+          "title": "How West Asia's Shipping Crisis Forced A Rerouting Of India's Trade In 2026",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOT3FmRnRUdFRMTXpVUXFha0h4UXI2VzR3V0wzenNieFBWcUUzenFFSVp4Q1ctdXJRazlINzNZUWlOcEhGNEt4STMtdTZyTkZCMkFmc2lySFNOREpRUFA3eHZDdFNTcTRkOUhSU1FBSTRZUml0Mm0zVkVqd1ZCclMzMHBUaG5tV1Y4bXhWVVBucG5Ib3FFdVhLamdaNTdNTlNrUVdsMDFqcGFXcURYRldjQ2Zn?oc=5"
+        },
+        {
+          "title": "중앙해심, 외국인 선원 교육자료 배포",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334592"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "SK텔레콤·싱텔, AI가 스스로 운영하는 6G 개발…2029년까지 협력 확대",
+          "url": "https://www.joongangenews.com/news/articleView.html?idxno=573009"
+        },
+        {
+          "title": "SK텔레콤, 6G 경쟁 무대 넓힌다…AI·센싱·위성통신 융합 추진",
+          "url": "http://www.seouleconews.com/news/articleView.html?idxno=95839"
+        },
+        {
+          "title": "Recap 2026: Hormuz war reshaped East of Suez bunker markets",
+          "url": "https://www.hellenicshippingnews.com/recap-2026-hormuz-war-reshaped-east-of-suez-bunker-markets/"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "日 증시, 美 반도체주 급락에 하락 개장",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451029"
+        },
+        {
+          "title": "美 반도체 中 수출규제에 동맹국도 반발… 日·네덜란드 “주권 침해”",
+          "url": "https://n.news.naver.com/mnews/article/366/0001213592?sid=104"
+        },
+        {
+          "title": "Recap 2026: Hormuz war reshaped East of Suez bunker markets",
+          "url": "https://www.hellenicshippingnews.com/recap-2026-hormuz-war-reshaped-east-of-suez-bunker-markets/"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+          "url": "https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis"
+        },
+        {
+          "title": "Wave of Russian attacks on Black Sea cargo ships escalate trade crisis",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaDVvOTl5WnU2TGttRmlfQmRFRndSb2F3QkZJS0MyNmUwVHBKQjlpdVQzdUlIZ211NEgtVjhscnp1Y09kWjRKSlNpbC1KYVgySUc4NHhLWklibW1zQ3hlYlQ4ZWwyeG5MSlJ1WjYza3VGS0lmRFpleUJjSnQta2JlVjljVDBsY19zSWlrdmY0bm8xdXJTdk1LOHZ5UUZtRUduTWMxNUhoYw?oc=5"
+        },
+        {
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 3,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "'대전의 엔비디아' 성심당…대만 언론도 주목한 딸기시루의 위력",
+          "url": "https://n.news.naver.com/mnews/article/053/0000064085?sid=102"
+        },
+        {
+          "title": "美 반도체 규제에 중국 반발…희토류 보복 카드 만지작",
+          "url": "https://www.kbmaeil.com/article/20261223500373"
+        },
+        {
+          "title": "“트럼프·김정은 내년 만날 가능성 27%”…예측 AI 떴다 [팩플]",
+          "url": "https://n.news.naver.com/mnews/article/025/0003574296?sid=105"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "美 반도체 中 수출규제에 동맹국도 반발… 日·네덜란드 “주권 침해”",
+          "url": "https://n.news.naver.com/mnews/article/366/0001213592?sid=104"
+        },
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "중앙해심, 외국인 선원 교육자료 배포",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334592"
+        },
+        {
+          "title": "중앙해양안전심판원, 해양사고 예방 교육자료 3개 외국어로 제공",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324228"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "디지털 포워더 ‘포르토’ 파산 신청",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61573"
+        },
+        {
+          "title": "유럽공항 항공화물 대부분 ‘감소세’",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61564"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "호르무즈서 유조선 4척 피격…국제유가 3주 만에 최고",
+          "url": "https://n.news.naver.com/mnews/article/015/0005368874?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "1763 Days of russia-Ukraine War – russian Casualties in Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcWM0Ni1GYlk3SWxzWTYtSk03MDJ4b0xVdktiUjE2dTZaUG5jVkpPQ2hmbUZ5YXZQV0VNMEdCUHpvUExmZnFheTdaVHBuYk5rYmk1NGlCdjBNVTdnZ3lhWHRyYWJKVkY4ZHZSbHZXOGNJc1lOaGFtcXBjYmcyLUV2OGd1VlJDSTc4UEJBbzhoeGVEcnVOOUpmZlJ3bjJQZXFmVTAwV1Fn?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 17,
+  "generated_at": "2026-12-23T05:15:48Z"
+}
