@@ -1,23 +1,43 @@
 {
   "headlines": [
     {
-      "id": "4627f76d771a",
-      "title": "박정석 해운협회장 “내년 선박 공급 과잉… 운임 하락 압력 거세질 것...",
-      "content_summary": "5%에 달하면서 선박 공급 과잉에 따른 운임 하락 압력이 더욱 거세질 것”이라고 24일 밝혔다. 박 회장은 이날 신년사를 통해 “해운산업의 경쟁력을 강화하고 미래가치를 한 단계 끌어 올리기 위해 부단한 노력을 기울여야...",
+      "id": "4bfc6133424a",
+      "title": "진도 해역 화물선 충돌로 벙커C유 누출…악천후에 방제 난항",
+      "content_summary": "진도 해역에서 화물선 2척이 충돌해 벙커C유가 누출된 가운데 강풍과 높은 파도로 방제 작업과 정확한... 3척, 항공기 2대를 투입해 방제 작업과 해상 예찰 활동을 벌이고 있다. 그러나 이날 오전 11시 기준 사고...",
       "source_name": "Naver News",
-      "url": "https://n.news.naver.com/mnews/article/366/0001213882?sid=101",
-      "published_at_utc": "2026-12-24T04:55:00Z",
-      "group_count": 11,
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099294",
+      "published_at_utc": "2026-12-25T04:42:00Z",
+      "group_count": 7,
       "insights": {}
     },
     {
-      "id": "071d806131b8",
-      "title": "트리니티항공, 인천-시드니 취항 4주년…여객 45만·화물 8000t 돌파",
-      "content_summary": "항공화물 탑재 용기(ULD) 기반의 운송 시스템을 적용해 장거리 노선에서의 운송 안정성과 운영 효율성도 함께 높였다. 인천-시드니 노선은 현재 매일 운항 중이다. 출발 편은 인천국제공항에서 오후 9시 40분경 떠나...",
+      "id": "236a19b04db6",
+      "title": "\"홀대\" 차별\" \"반대\" \"환영\"...'2차 공공기관 지방이전 계획' 발표 '후폭...",
+      "content_summary": "한국은행을 비롯한 금융기관 노조들의 반대 시위와 삭발식, 국정조사 요구, 법적 대응, 총파업 예고 등이... 또 나머지 도로·교통, 우편·물류, 임업, 원자력 분야 10개 기관은 김천혁신도시에 배치될 전망이다. 이에 대해...",
       "source_name": "Naver News",
-      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=92188",
-      "published_at_utc": "2026-12-24T02:24:00Z",
-      "group_count": 9,
+      "url": "http://www.jbsori.com/news/articleView.html?idxno=18417",
+      "published_at_utc": "2026-12-24T22:12:00Z",
+      "group_count": 7,
+      "insights": {}
+    },
+    {
+      "id": "1d57265d798e",
+      "title": "박정석 해운협회장 \"내년 에너지 국적선 적취율 제고 총력\"",
+      "content_summary": "이날 박 회장은 내년 해운업황에 대해 지정학적 리스크와 보호무역주의 확산에 따른 글로벌 공급망 혼란이 지속되는 가운데 선박 공급 과잉에 따른 운임 하락 압력도 커질 것으로 전망했다. 박 회장은 \"2027년 해운...",
+      "source_name": "Naver News",
+      "url": "https://n.news.naver.com/mnews/article/138/0002253303?sid=101",
+      "published_at_utc": "2026-12-24T06:47:00Z",
+      "group_count": 6,
+      "insights": {}
+    },
+    {
+      "id": "cdc4003a5b9a",
+      "title": "Port Houston posts record November container volumes",
+      "content_summary": "Strong energy exports and record November container volumes at Port Houston’s public terminals continue to show the Houston Ship Channel’s critical role in supporting American industry, jobs and economic growth. Foreign tonnage moving along the channel rose 15% year to date through October, driven largely by exports of crude oil and refined petroleum products. Houston […] The post Port Houston posts record November container volumes appeared first on Container News.",
+      "source_name": "Container News",
+      "url": "https://container-news.com/port-houston-posts-record-november-container-volumes/",
+      "published_at_utc": "2026-12-24T17:00:56Z",
+      "group_count": 5,
       "insights": {}
     },
     {
@@ -26,41 +46,21 @@
       "content_summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "source_name": "BBC Business",
       "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "published_at_utc": "2026-12-24T04:50:47Z",
-      "group_count": 8,
+      "published_at_utc": "2026-12-24T14:25:11Z",
+      "group_count": 4,
       "insights": {}
     },
     {
-      "id": "a372223f5abe",
-      "title": "中 상무부, 미중 무역휴전 6개월 연장 확인…내년 7월 10일까지",
-      "content_summary": "중국 상무부가 도널드 트럼프 미국 대통령이 발표한 미중 무역휴전 6개월 연장을 확인했다. 양국은 내년 1월 10일 만료 예정이던 관련 조치의 적용 기한을 7월 10일까지 연장하기로 했다. 중국 상무부는 24일 홈페이지를 통해 양국 경제·무역 협상팀이 협의를 거쳐 '미중 쿠알라룸푸르 경제·무역 협의 공동 합의'의 관련 조치를 연장하기로 합의했다고 밝혔다. 지난해 10월 부산에서 열린 양국 정상회동에서 확인한 합의의 적용 기한을 6개월 늘리는 것이다. 앞서 트럼프 대통령은 미중 무역휴전을 6개월 연장한다고 발표했다. 이번 상무부 발표는 중국 측도 연장 합의를 공식 확인하고 구체적인 종료 시점을 제시한 것이다....",
-      "source_name": "머니투데이",
-      "url": "https://www.mt.co.kr/world/2026/12/24/2026122414085723481",
-      "published_at_utc": "2026-12-24T05:12:24Z",
-      "group_count": 7,
-      "insights": {}
-    },
-    {
-      "id": "3bc933b2b34e",
-      "title": "ONE names its first methanol dual-fuel containership",
-      "content_summary": "Ocean Network Express (ONE) has held the naming ceremony for ONE GREEN, the first methanol dual-fuel newbuilding in its owned fleet, at Jiangnan Shipyard in Shanghai, China. The 13,000 TEU containership is the first in a series of methanol dual-fuel vessels ordered by the Singapore-headquartered carrier. In January 2024, ONE signed shipbuilding contracts with Jiangnan […] The post ONE names its first methanol dual-fuel containership appeared first on Container News.",
+      "id": "c386f332ce6f",
+      "title": "Emirates SkyCargo renews humanitarian logistics partnership with Dubai Humanitarian",
+      "content_summary": "Emirates SkyCargo and Dubai Humanitarian have renewed their Memorandum of Understanding (MoU) to strengthen humanitarian logistics, emergency response and supply chain resilience. The partnership, first established in 2020, will explore preferential freight rates and dedicated air cargo capacity to support the delivery of humanitarian assistance during global emergencies. The renewed agreement also covers knowledge exchange, […] The post Emirates SkyCargo renews humanitarian logistics...",
       "source_name": "Container News",
-      "url": "https://container-news.com/one-names-its-first-methanol-dual-fuel-containership/",
-      "published_at_utc": "2026-12-24T03:00:37Z",
-      "group_count": 7,
-      "insights": {}
-    },
-    {
-      "id": "2655691425f1",
-      "title": "Projectile Strike On Saudi Arabia’s Jazan Port Pier Kills Filipino Worker And Injures 2 Others",
-      "content_summary": "Projectile Strike On Saudi Arabia’s Jazan Port Pier Kills Filipino Worker And Injures 2 Others Marine Insight",
-      "source_name": "Marine Insight",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWnMzYXF5RjZMWWxUWTMwd2VyT1RpNGJVRkxYZmVqNWtnUVhNX2p6VWg4dHJlQ2RPRHJiWmJNb3FfZk9lNlllbTRaNnBWcG90ZnpLVW1kTVdVaVNMLVJ2ZlN4WFBqMDRLTk82V1JYdU5IaXIxX1lsN09yQVpkdnlXSXhYbXg?oc=5",
-      "published_at_utc": "2026-12-22T11:13:55Z",
-      "group_count": 5,
+      "url": "https://container-news.com/emirates-skycargo-renews-humanitarian-logistics-partnership-with-dubai-humanitarian/",
+      "published_at_utc": "2026-12-24T19:30:32Z",
+      "group_count": 3,
       "insights": {}
     }
   ],
   "total": 6,
-  "generated_at": "2026-12-24T05:22:07Z"
+  "generated_at": "2026-12-25T05:04:30Z"
 }
