@@ -1,0 +1,66 @@
+{
+  "headlines": [
+    {
+      "id": "2f1981a3d7fa",
+      "title": "코레일, 올해 철도화물 수송량 반등…내년 수송량 2천만 톤 목포",
+      "content_summary": "국내 철도와 해운, 중국횡단철도(TCR)를 연계해 컨테이너 수출을 지원하는 '국제복합운송'도 괄목할 만한... 고속열차를 활용한 당일 배송서비스 'KTX특송'은 경량·소형 화물의 운임을 낮췄다. 또 고속철도 통합 이후...",
+      "source_name": "Naver News",
+      "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18656",
+      "published_at_utc": "2026-12-28T00:14:00Z",
+      "group_count": 10,
+      "insights": {}
+    },
+    {
+      "id": "c10e8eb8a296",
+      "title": "후티 \"사우디 수도 발전소·제다 송전 시설 공격\"",
+      "content_summary": "변압기가 공격받은 사실을 확인하며 단호한 대응을 경고했습니다. 이런 가운데 후티 반군은 예멘 남서부 타이즈의 한 시장에서 사우디군의 공습으로 18명이 숨지고 21명이 다쳤다고 주장했습니다. 그러나 예멘 정부군은...",
+      "source_name": "Naver News",
+      "url": "https://n.news.naver.com/mnews/article/214/0001544757?sid=104",
+      "published_at_utc": "2026-12-28T00:39:00Z",
+      "group_count": 6,
+      "insights": {}
+    },
+    {
+      "id": "4a278ccc4d0e",
+      "title": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law",
+      "content_summary": "Trump frames chips export restrictions bill as ‘misguided legislation’ but says he will allow it to become law Washington Examiner",
+      "source_name": "Washington Examiner",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPTml1aVE3dW1RUHM2LU5GRkhsZVo0SElySXBrZ0hMM0ZrX1BteF9RWS0yYXdsVk9taTlHeVUzaVRfRzk4Qk5vODRtQmV5T19JNk1UVjdkc2prOFY0Rko3SnRMTWcxSDdOYTNDMklUaHFhbXNLclhyeDM4U19UdmJlVlV0MU8ta2NHb29qcHZkSHVVNndCc0lHaE5uV3pvcnloR3BuVkpOMFBHX2U5UEVwSjRoa1M4bmd0SlE?oc=5",
+      "published_at_utc": "2026-12-28T00:51:33Z",
+      "group_count": 5,
+      "insights": {}
+    },
+    {
+      "id": "3e48b7f95a6b",
+      "title": "우키시마호 명부 75종 첫 종합분석…승선자 3542명 중 2422명 신원 확인",
+      "content_summary": "우키시마호는 일제강점기 말기인 1945년 8월 24일 강제징용 조선인과 가족들을 태우고 일본 아오모리현 오미나토를 출발해 부산항으로 향하던 중 교토부 마이즈루항 앞바다 300m 지점에서 폭발과 함께 침몰한 배다....",
+      "source_name": "Naver News",
+      "url": "https://n.news.naver.com/mnews/article/277/0005861520?sid=102",
+      "published_at_utc": "2026-12-28T04:03:00Z",
+      "group_count": 4,
+      "insights": {}
+    },
+    {
+      "id": "9e6c0f3e88ab",
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "content_summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+      "source_name": "BBC Business",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+      "published_at_utc": "2026-12-28T04:52:41Z",
+      "group_count": 4,
+      "insights": {}
+    },
+    {
+      "id": "e79401f31bf1",
+      "title": "Trump to allow export-control bill become law without his signature",
+      "content_summary": "Trump to allow export-control bill become law without his signature upi",
+      "source_name": "upi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdVlLc1ZOR0FacGJtVVVJWllGQ1prRVBFY1NjMFZHck9CQlN4eEZuc3BRVEVlMGMxV3RWWFlwMVVmSHk2Z1BONVdoN1hxTVl5UGxSLWU2aFAwV3hKUms5SzdhTGg2WENJdGxwS1Rnc0F1SG1MX0ZSLW4zZkhxWlliNDN0UlJ5WnF5SlN4Ui1HdGRZenNNekNXZ3VoUmF5enfSAaQBQVVfeXFMT3dZLW5adFpUeGdFc0x2OVhnTTRtWWJDa1JoaVFDOG5TN3c2TUVTWGZldWpkdWhXN0FHdElEYkcwT2hrV2ROYTdLZEV3anJ6Zkd1enZycHg3NjZuMjJESThGWDF4SDl4WVExdWFuMGxwcXZUYV9JazZDR1RJeXF0b0Yzc1VqeHNSanVhc0w0U2ZXUDNfZ1dRR01SdDZSYzhTRklVZ1M?oc=5",
+      "published_at_utc": "2026-12-28T00:42:44Z",
+      "group_count": 4,
+      "insights": {}
+    }
+  ],
+  "total": 6,
+  "generated_at": "2026-12-28T05:18:36Z"
+}

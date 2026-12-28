@@ -1,72 +1,42 @@
 {
   "keywords": [
     {
-      "text": "hong kong",
-      "count": 20,
+      "text": "become law",
+      "count": 25,
       "size": 100
     },
     {
-      "text": "spot rates",
-      "count": 15,
+      "text": "strait of",
+      "count": 17,
       "size": 100
     },
     {
-      "text": "christmas eve",
-      "count": 14,
+      "text": "of hormuz",
+      "count": 17,
       "size": 100
     },
     {
-      "text": "for autonomous",
-      "count": 13,
+      "text": "law without",
+      "count": 16,
       "size": 100
     },
     {
-      "text": "도널드 트럼프 미국",
-      "count": 13,
-      "size": 100
-    },
-    {
-      "text": "ahead of",
-      "count": 13,
-      "size": 100
-    },
-    {
-      "text": "for 2027",
-      "count": 13,
-      "size": 100
-    },
-    {
-      "text": "amazon warehouse",
+      "text": "bill but",
       "count": 12,
       "size": 100
     },
     {
-      "text": "middle east",
-      "count": 12,
-      "size": 100
-    },
-    {
-      "text": "record november",
+      "text": "warns of",
       "count": 11,
       "size": 100
     },
     {
-      "text": "트럼프 미국 대통령이",
-      "count": 11,
-      "size": 100
-    },
-    {
-      "text": "the international",
+      "text": "his signature",
       "count": 10,
       "size": 100
     },
     {
-      "text": "zim integrated",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "the loadstar",
+      "text": "without his",
       "count": 10,
       "size": 100
     },
@@ -76,431 +46,461 @@
       "size": 100
     },
     {
+      "text": "he will not",
+      "count": 9,
+      "size": 90
+    },
+    {
+      "text": "middle east",
+      "count": 9,
+      "size": 90
+    },
+    {
+      "text": "china warns",
+      "count": 9,
+      "size": 90
+    },
+    {
+      "text": "in 2027",
+      "count": 9,
+      "size": 90
+    },
+    {
+      "text": "will not sign",
+      "count": 8,
+      "size": 80
+    },
+    {
+      "text": "won’t sign",
+      "count": 8,
+      "size": 80
+    },
+    {
+      "text": "for 2027",
+      "count": 8,
+      "size": 80
+    },
+    {
+      "text": "won't sign",
+      "count": 7,
+      "size": 70
+    },
+    {
+      "text": "he won’t",
+      "count": 7,
+      "size": 70
+    },
+    {
+      "text": "on ai",
+      "count": 7,
+      "size": 70
+    },
+    {
+      "text": "철도와 해운, 중국횡단철도(tcr)를",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "네덜란드·영국·캐나다 신규 풀필먼트",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "and environmental",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "일본 아오모리현 오미나토에서",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "global economy",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "해운 상장기업 브랜드평판",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "korea customs",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "1945년 8월 24일",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "폭발과 함께 침몰했다",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "기틀을 다진 해였다면",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "풀필먼트 거점 가동과",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "bill become",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "정책의 기틀을 다진",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "sign chips",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "air strike",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "거점 가동과 미주",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "to expand",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "국내 철도와 해운",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "of global",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "미주 센터 확장",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "파견 연장 수정",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "to china",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "ahead of",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "ras isa",
+      "count": 6,
+      "size": 60
+    },
+    {
+      "text": "해운, 중국횡단철도(tcr)를 연계한",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "personal information",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "its infrastructure",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "자유무역협정(fta) 기금사업",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "hmm, 고려해운, 장금상선",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "canal authority",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "마이즈루항 앞바다 300m",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "작전구역을 호르무즈 해협에",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "ship recycling",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "인프라 경쟁력을 강조했다",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "앞바다 300m 지점에서",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "경량·소형 화물의 운임을",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "controls bill",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "global supply",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "modernise its",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "선정하고 정책의 기틀을",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "다진 해였다면, 내년은",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "해였다면, 내년은 국민",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "호르무즈 해협에 가까운",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "to modernise",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "“no manifest",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "manifest, no",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "중 교토부 마이즈루항",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "한진 대표이사 사장은",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "in malaysia",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "los angeles",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "오만 남방 외해까지",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "해협에 가까운 오만",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "고속철도 통합 이후",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "to restore",
+      "count": 5,
+      "size": 50
+    },
+    {
       "text": "long beach",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "to extend",
-      "count": 10,
-      "size": 100
-    },
-    {
-      "text": "schedule reliability",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "부산항만공사(bpa, 사장",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "25일 뉴시스에 따르면",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "kong customs",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "the year",
-      "count": 9,
-      "size": 90
-    },
-    {
-      "text": "traffic congestion",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "customs broker",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "posts record",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "dhl supply",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "중국의 무역 휴전",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "rates up",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "surge as",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "of 2026",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "a year",
-      "count": 8,
-      "size": 80
-    },
-    {
-      "text": "maritime executive",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "uncertainty and",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "has announced",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "3척, 항공기 2대를",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "demand for",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "strait of",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "of hormuz",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "as trump",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "해협 인근 선박",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "year in",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "of its",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "due to",
-      "count": 7,
-      "size": 70
-    },
-    {
-      "text": "한국앤컴퍼니그룹(29건), 장금상선(22건), 한화(18건",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "deteriorated berth",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "terminal handling",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "trucking industry",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "customs seizes",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "tariff refunds",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "to strengthen",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "for christmas",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "houston posts",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "warehouse in",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "china extend",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "air vehicles",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "extend their",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "rail traffic",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "peak season",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "wall street",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "rates surge",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "ai cheating",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "broker exam",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "photo) hong",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "함정 3척, 항공기",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "hybrid air",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "six months",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "hit record",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "tariffs on",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "with photo",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "친환경 선대 전환을",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "선대 전환을 둘러싼",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "전환을 둘러싼 규제",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "baltic dry",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "as houthis",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "in rialto",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "stocks to",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "운임 하락 압력이",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "strike on",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "rates hit",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "수출 규제 강화",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "해군 함정 3척",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "$400k in",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "the most",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "to leave",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "agree to",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "post the",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "6 months",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "dry bulk",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "us and",
-      "count": 6,
-      "size": 60
-    },
-    {
-      "text": "geopolitical uncertainty",
       "count": 5,
       "size": 50
     },
     {
-      "text": "life-saving appliance",
+      "text": "친환경 예인선 등",
       "count": 5,
       "size": 50
     },
     {
-      "text": "tender rejections",
+      "text": "가동과 미주 센터",
       "count": 5,
       "size": 50
     },
     {
-      "text": "handling charges",
+      "text": "예멘 후티 반군의",
       "count": 5,
       "size": 50
     },
     {
-      "text": "merry christmas",
+      "text": "allow it",
       "count": 5,
       "size": 50
     },
     {
-      "text": "mexico business",
+      "text": "fuel and",
       "count": 5,
       "size": 50
     },
     {
-      "text": "christmas party",
+      "text": "twice as",
       "count": 5,
       "size": 50
     },
     {
-      "text": "operations and",
+      "text": "but will",
       "count": 5,
       "size": 50
     },
     {
-      "text": "qatar airways",
+      "text": "the gulf",
       "count": 5,
       "size": 50
     },
     {
-      "text": "metric tonnes",
+      "text": "new york",
       "count": 5,
       "size": 50
     },
     {
-      "text": "반군의 사우디 항만시설",
+      "text": "no load”",
       "count": 5,
       "size": 50
+    },
+    {
+      "text": "need to",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "red sea",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "of los",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "it to",
+      "count": 5,
+      "size": 50
+    },
+    {
+      "text": "early-warning intelligence",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "environmental surcharges",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "third-party verification",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "authority accelerates",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "fleet cosco doesn’t",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "saudi-led coalition",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "accelerates efforts",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "customs declaration",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "cosco doesn’t need",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "maintenance hangar",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "load” requirements",
+      "count": 4,
+      "size": 40
+    },
+    {
+      "text": "기업정보는 유니콘팩토리 빅데이터",
+      "count": 4,
+      "size": 40
     }
   ],
-  "total_keywords": 44999,
-  "generated_at": "2026-12-25T05:05:41Z"
+  "total_keywords": 32241,
+  "generated_at": "2026-12-28T05:19:04Z"
 }

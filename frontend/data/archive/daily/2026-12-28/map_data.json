@@ -1,0 +1,241 @@
+{
+  "countries": [
+    {
+      "code": "CN",
+      "count": 26,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+        },
+        {
+          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "code": "US",
+      "count": 25,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "\"AI 무기화에 내년 최우선 투자처는 사이버 보안\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451491"
+        },
+        {
+          "title": "포스코인터 \"인니 가스전 인수로 연 1.3억달러 영업익 창출\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451482"
+        },
+        {
+          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 24,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "한은 '보복성 세종 이전설' 불거지자…국토부 \"사실 아냐\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451487"
+        },
+        {
+          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+        },
+        {
+          "title": "미국發 저가 택배 위기… 한국 택배시장도 남의 일 아냐",
+          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324278"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 24,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "축구 알나스르, 호날두 빼고 ACLE 알와슬에 1-2 패배...16강 조기 확정 무...",
+          "url": "https://m.sports.naver.com/kfootball/article/425/0000216464"
+        },
+        {
+          "title": "[WIKI WAR REPORT] 美, 이란 대규모 공습 가능해도 장기전은 부담...얇아...",
+          "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197016"
+        },
+        {
+          "title": "이란전 몇 주 만에 ‘텅 빈’ 미군 무기고…중국과 싸우려면 최대 10년 ...",
+          "url": "https://n.news.naver.com/mnews/article/081/0003712708?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 18,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[WIKI WAR REPORT] 美, 이란 대규모 공습 가능해도 장기전은 부담...얇아...",
+          "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197016"
+        },
+        {
+          "title": "후티 \"사우디 수도 발전소·제다 송전 시설 공격\"",
+          "url": "https://n.news.naver.com/mnews/article/214/0001544757?sid=104"
+        },
+        {
+          "title": "호날두 뺀 알나스르, '골키퍼 알까기'로 ACLE 알와슬전 2대 1 패배",
+          "url": "https://m.sports.naver.com/kfootball/article/055/0001413544"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 12,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459"
+        },
+        {
+          "title": "\"분담금 냈더니 또 부담금… 억대 청구서가 재건축 발목\"",
+          "url": "https://www.mt.co.kr/estate/2026/12/28/2026122811370097661"
+        },
+        {
+          "title": "[기고]이란 경제는 악화되는데, 왜 호르무즈는 더 위험해지는가…김태...",
+          "url": "https://n.news.naver.com/mnews/article/021/0002842898?sid=100"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "포스코인터 \"인니 가스전 인수로 연 1.3억달러 영업익 창출\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451482"
+        },
+        {
+          "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades"
+        },
+        {
+          "title": "CM's strike dare to drivers amid assault allegations in Rubel Sheikh 'encounter' case",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZU5aZGRMemVWb28yNHcxTTNQVExubDh0M1hzbHNaOThkaUNNdGN4QjYxd0pvMl9jR3UtUWllSzhzc1VIa19BTHdTaTJ3Q1c4cS10OHZxaWxvYzFQSzZBVVU2RjY0WWY0SUdqRHk2cmVwUjZHMWdsMXd0RVpSeDlhTUh6eERUSHlPYnV4RkdiWkMweW9HVGtabmJxdm8wenpRUS1XUnNkRGlKVUJMNFdWRU40SkRFUGg0YjJaY2t0dDJCMGpqbDI5RW1VZFYtYjVIUUU3ZDc3RnEzQUd0aVN4UNIB5gFBVV95cUxPcTZDUnV6NXdMaXE0WVBzSTEyZzBSelRvM0trendZWTBLVnIzSWxSTHM4V2tCcUQ0WFVpS3pGLTdyN3NtenBwN203WUpVNTRHbDRBQVRBVU55d01hM05DeTRJMmVMZVNZa082UGpLZDZMQTJwWW5XZC1nYWxBLVliZXFjd29PMkw0al85WExQYThhNVMwR0poSE9OdUhqMW5hNGpHSm9tQVl5T0xVTTI1RTZRa3J0YVJNRjk1NHhOVTJmRzZ4cUJfeV9ZUm9sTS1rOHh0bEhkZHdab1RlNmVBVmhhUDR4Zw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "BOJ 의사록 \"환율, 물가에 가장 중요…통화정책에 고려해야\"(상보)",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451469"
+        },
+        {
+          "title": "[ASIA BIZ] 미국만 믿을 수 없는 일본…553조원 방위비에 드론 5만대, 달...",
+          "url": "https://www.ajunews.com/view/20261227110815425"
+        },
+        {
+          "title": "일본 가와사키중공업 CEO 휴머노이드 로봇의 제조업 혁신에 회의적 : \"최...",
+          "url": "https://www.huffingtonpost.kr/article/263286"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
+        },
+        {
+          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
+          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
+        },
+        {
+          "title": "\"대만은 중국 땅\"...트럼프의 충격 발언 [자막뉴스]",
+          "url": "https://n.news.naver.com/mnews/article/052/0002452792?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[2026 K-산업 결산 ⑤ 철강] '감산·파업' 넘기며 고비…내년도 '첩첩산...",
+          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103966"
+        },
+        {
+          "title": "\"깨워도 반응 없었다\" 27세 축구선수, 어머니가 깨우다 발견한 '비극'... 컵대회 승리 취해 폭음→돌연사",
+          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122812420146309"
+        },
+        {
+          "title": "[티조챗] \"내년에 체르노빌급 대재앙 온다\"…억만장자들 생존 벙커 짓는...",
+          "url": "https://n.news.naver.com/mnews/article/448/0000660097?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port"
+        },
+        {
+          "title": "푸틴 만난 러시아 기업인들 “우크라 전쟁 2년 더”",
+          "url": "https://n.news.naver.com/mnews/article/023/0004017737?sid=104"
+        },
+        {
+          "title": "러, 성탄 휴전 끝나자 키이우 공습… 젤렌스키 \"북한제 미사일 동원\"",
+          "url": "https://n.news.naver.com/mnews/article/469/0000973728?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "푸틴 만난 러시아 기업인들 “우크라 전쟁 2년 더”",
+          "url": "https://n.news.naver.com/mnews/article/023/0004017737?sid=104"
+        },
+        {
+          "title": "러, 성탄 휴전 끝나자 키이우 공습… 젤렌스키 \"북한제 미사일 동원\"",
+          "url": "https://n.news.naver.com/mnews/article/469/0000973728?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "SG",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
+          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 13,
+  "generated_at": "2026-12-28T05:18:36Z"
+}
