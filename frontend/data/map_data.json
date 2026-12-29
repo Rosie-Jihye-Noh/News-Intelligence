@@ -1,173 +1,192 @@
 {
   "countries": [
     {
-      "code": "CN",
-      "count": 26,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
-        },
-        {
-          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
-        },
-        {
-          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "code": "US",
-      "count": 25,
+      "count": 44,
       "risk_level": "high",
       "articles": [
         {
-          "title": "\"AI 무기화에 내년 최우선 투자처는 사이버 보안\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451491"
+          "title": "2027 신년사/ 한국해운협회 박정석 회장",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58483"
         },
         {
-          "title": "포스코인터 \"인니 가스전 인수로 연 1.3억달러 영업익 창출\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451482"
+          "title": "[美 쿠바공습] 美 에너지 전문가들 \"쿠바발 에너지 공급 차질 가능성 작아\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451699"
         },
         {
-          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+          "title": "[노현우의 인컴] 트럼프보다 금리 잘 아는 이재명…한은 이전이 시험대",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451698"
         }
       ]
     },
     {
       "code": "KR",
-      "count": 24,
+      "count": 38,
       "risk_level": "high",
       "articles": [
         {
-          "title": "한은 '보복성 세종 이전설' 불거지자…국토부 \"사실 아냐\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451487"
+          "title": "2027 신년사/ 한국해양교통안전공단 안영철 이사장",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58486"
         },
         {
-          "title": "S&P500 선물, 트럼프 대중 반도체 수출 규제법 수용에 하락…美 국채금리↓",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451481"
+          "title": "신년기획/ 2026년 해상법 이슈 좌담",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58484"
         },
         {
-          "title": "미국發 저가 택배 위기… 한국 택배시장도 남의 일 아냐",
-          "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324278"
+          "title": "2027 신년사/ 한국해운협회 박정석 회장",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58483"
         }
       ]
     },
     {
-      "code": "YE",
-      "count": 24,
+      "code": "CN",
+      "count": 26,
       "risk_level": "high",
       "articles": [
         {
-          "title": "축구 알나스르, 호날두 빼고 ACLE 알와슬에 1-2 패배...16강 조기 확정 무...",
-          "url": "https://m.sports.naver.com/kfootball/article/425/0000216464"
+          "title": "샬롬나비 “전작권 전환 서두르지 말라… 한미동맹 약화 우려”",
+          "url": "https://www.christiantoday.co.kr/news/379629"
         },
         {
-          "title": "[WIKI WAR REPORT] 美, 이란 대규모 공습 가능해도 장기전은 부담...얇아...",
-          "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197016"
+          "title": "삼성전자 올해 반토막 났는데…\"지금이 매수 타이밍\" 외쳤다",
+          "url": "https://n.news.naver.com/mnews/article/015/0005370925?sid=101"
         },
         {
-          "title": "이란전 몇 주 만에 ‘텅 빈’ 미군 무기고…중국과 싸우려면 최대 10년 ...",
-          "url": "https://n.news.naver.com/mnews/article/081/0003712708?sid=104"
-        }
-      ]
-    },
-    {
-      "code": "SA",
-      "count": 18,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "[WIKI WAR REPORT] 美, 이란 대규모 공습 가능해도 장기전은 부담...얇아...",
-          "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=197016"
-        },
-        {
-          "title": "후티 \"사우디 수도 발전소·제다 송전 시설 공격\"",
-          "url": "https://n.news.naver.com/mnews/article/214/0001544757?sid=104"
-        },
-        {
-          "title": "호날두 뺀 알나스르, '골키퍼 알까기'로 ACLE 알와슬전 2대 1 패배",
-          "url": "https://m.sports.naver.com/kfootball/article/055/0001413544"
+          "title": "D램 이어 낸드도…美 반도체 규제에 삼전·SK하닉 쫓아오는 中",
+          "url": "https://n.news.naver.com/mnews/article/029/0003066831?sid=101"
         }
       ]
     },
     {
       "code": "IR",
-      "count": 12,
+      "count": 23,
       "risk_level": "high",
       "articles": [
         {
-          "title": "[국제경제 10대 뉴스-①] 미·이란 전쟁과 워시號 출범",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451459"
+          "title": "2027 신년사/ 한국해운협회 박정석 회장",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58483"
         },
         {
-          "title": "\"분담금 냈더니 또 부담금… 억대 청구서가 재건축 발목\"",
-          "url": "https://www.mt.co.kr/estate/2026/12/28/2026122811370097661"
+          "title": "미래에셋 \"트럼프 쿠바 공격, 레임덕 이미지 탈피 의도…금융시장 영향...",
+          "url": "https://www.newspim.com/news/view/20261229000758"
         },
         {
-          "title": "[기고]이란 경제는 악화되는데, 왜 호르무즈는 더 위험해지는가…김태...",
-          "url": "https://n.news.naver.com/mnews/article/021/0002842898?sid=100"
+          "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
         }
       ]
     },
     {
-      "code": "IN",
-      "count": 9,
+      "code": "YE",
+      "count": 21,
       "risk_level": "high",
       "articles": [
         {
-          "title": "포스코인터 \"인니 가스전 인수로 연 1.3억달러 영업익 창출\"",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451482"
+          "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 최소 15명 사망\"",
+          "url": "https://n.news.naver.com/mnews/article/055/0001413905?sid=104"
         },
         {
-          "title": "India’s Decade-Long Stock Winning Run at Risk as AI Hedge Fades",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-28/india-s-decade-long-stock-winning-run-at-risk-as-ai-hedge-fades"
+          "title": "후티 \"사우디 공격에 15명 사망\"...예멘 내전 다시 격화",
+          "url": "https://n.news.naver.com/mnews/article/052/0002453414?sid=104"
         },
         {
-          "title": "CM's strike dare to drivers amid assault allegations in Rubel Sheikh 'encounter' case",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZU5aZGRMemVWb28yNHcxTTNQVExubDh0M1hzbHNaOThkaUNNdGN4QjYxd0pvMl9jR3UtUWllSzhzc1VIa19BTHdTaTJ3Q1c4cS10OHZxaWxvYzFQSzZBVVU2RjY0WWY0SUdqRHk2cmVwUjZHMWdsMXd0RVpSeDlhTUh6eERUSHlPYnV4RkdiWkMweW9HVGtabmJxdm8wenpRUS1XUnNkRGlKVUJMNFdWRU40SkRFUGg0YjJaY2t0dDJCMGpqbDI5RW1VZFYtYjVIUUU3ZDc3RnEzQUd0aVN4UNIB5gFBVV95cUxPcTZDUnV6NXdMaXE0WVBzSTEyZzBSelRvM0trendZWTBLVnIzSWxSTHM4V2tCcUQ0WFVpS3pGLTdyN3NtenBwN203WUpVNTRHbDRBQVRBVU55d01hM05DeTRJMmVMZVNZa082UGpLZDZMQTJwWW5XZC1nYWxBLVliZXFjd29PMkw0al85WExQYThhNVMwR0poSE9OdUhqMW5hNGpHSm9tQVl5T0xVTTI1RTZRa3J0YVJNRjk1NHhOVTJmRzZ4cUJfeV9ZUm9sTS1rOHh0bEhkZHdab1RlNmVBVmhhUDR4Zw?oc=5"
-        }
-      ]
-    },
-    {
-      "code": "JP",
-      "count": 7,
-      "risk_level": "high",
-      "articles": [
-        {
-          "title": "BOJ 의사록 \"환율, 물가에 가장 중요…통화정책에 고려해야\"(상보)",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451469"
-        },
-        {
-          "title": "[ASIA BIZ] 미국만 믿을 수 없는 일본…553조원 방위비에 드론 5만대, 달...",
-          "url": "https://www.ajunews.com/view/20261227110815425"
-        },
-        {
-          "title": "일본 가와사키중공업 CEO 휴머노이드 로봇의 제조업 혁신에 회의적 : \"최...",
-          "url": "https://www.huffingtonpost.kr/article/263286"
+          "title": "예멘 후티 반군 \"사우디, 모카 공격…어린이 포함 최소 15명 사망\"",
+          "url": "https://n.news.naver.com/mnews/article/421/0009370089?sid=104"
         }
       ]
     },
     {
       "code": "TW",
+      "count": 17,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "中企 37.2%, 대외 불확실성 속 2027년 수출 증가 전망",
+          "url": "http://www.snmnews.com/news/articleView.html?idxno=579313"
+        },
+        {
+          "title": "\"경제·안보 묶은 대미 TF 꾸려야\"…미중 경쟁·중동 위기 대응",
+          "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=373103"
+        },
+        {
+          "title": "수출 中企 10곳 중 4곳 “내년 수출 증가”…신제품·K브랜드 기대",
+          "url": "https://www.asiatime.co.kr/article/20261229500334"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 16,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "다시 불붙은 예멘 내전…후티 \"사우디 공격에 최소 15명 사망\"",
+          "url": "https://n.news.naver.com/mnews/article/055/0001413905?sid=104"
+        },
+        {
+          "title": "후티 \"사우디 공격에 15명 사망\"...예멘 내전 다시 격화",
+          "url": "https://n.news.naver.com/mnews/article/052/0002453414?sid=104"
+        },
+        {
+          "title": "예멘 후티 반군 \"사우디, 모카 공격…어린이 포함 최소 15명 사망\"",
+          "url": "https://n.news.naver.com/mnews/article/421/0009370089?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "신년기획/ 2027년 해운시장의 향방은?",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58481"
+        },
+        {
+          "title": "Chattogram Port Congestion triggers new penalty warning",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX1hIUVUzUmNtXzNiYTQ5NmI0LWE2M2kzZHVYREpQZ3U5NGJxVE81ODFsQS1vRFUzSThnN19vbkYyUXlZRmZzVzlDOHJpeFhSMnlTTnpLbGl5dG9MZEt5clU5MlFGcVBEcmFxMi1yQ0J6UlFEZW80ZmhTaFUtdkFYei1OV0pQOGZIZXgtUHJ6d2Y2c1ByUkJQVlA2T3NheXg2cFBrLVJ2cDJBOGVKT0E?oc=5"
+        },
+        {
+          "title": "India Boosts Duty-Free Sugar Imports After Global Prices Slump",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-29/india-boosts-duty-free-sugar-imports-after-global-prices-slump"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 8,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "일, 역내 에너지 안보·공급망 주도 추진… “한국도 전략적 대응 필요...",
+          "url": "https://weeklytrade.co.kr/news/view.html?section=1&category=3&item=&no=102955"
+        },
+        {
+          "title": "30만 점 고문헌, 지방 이전 우려…장서각 기탁 종가들 반발",
+          "url": "https://www.kyosu.net/news/articleView.html?idxno=214246"
+        },
+        {
+          "title": "부산항 한일 여객선 이용객 110만 명 돌파 눈앞…코로나19 이후 최대",
+          "url": "https://n.news.naver.com/mnews/article/011/0004697530?sid=102"
+        }
+      ]
+    },
+    {
+      "code": "RU",
       "count": 6,
       "risk_level": "high",
       "articles": [
         {
-          "title": "트럼프 대통령의 '中 대만 공격' 경고, 美증시 파장은",
-          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451478"
+          "title": "'선거 참패' 트럼프, 왜 쿠바 쳤나...수위는 조절 [뉴스UP]",
+          "url": "https://n.news.naver.com/mnews/article/052/0002453236?sid=104"
         },
         {
-          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
-          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
+          "title": "‘불확실의 뉴노멀’ 속 빛난 올해의 인물 7인",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334658"
         },
         {
-          "title": "\"대만은 중국 땅\"...트럼프의 충격 발언 [자막뉴스]",
-          "url": "https://n.news.naver.com/mnews/article/052/0002452792?sid=104"
+          "title": "미국 쿠바 공습, 트럼프 추가 공격 경고…쿠바 반박·한국 출국 권고",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312207"
         }
       ]
     },
@@ -177,65 +196,61 @@
       "risk_level": "high",
       "articles": [
         {
-          "title": "[2026 K-산업 결산 ⑤ 철강] '감산·파업' 넘기며 고비…내년도 '첩첩산...",
-          "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103966"
+          "title": "Middle East war: More vessels come under attack in the Persian Gulf",
+          "url": "https://www.hellenicshippingnews.com/middle-east-war-more-vessels-come-under-attack-in-the-persian-gulf/"
         },
         {
-          "title": "\"깨워도 반응 없었다\" 27세 축구선수, 어머니가 깨우다 발견한 '비극'... 컵대회 승리 취해 폭음→돌연사",
-          "url": "https://www.mt.co.kr/sports/2026/12/28/2026122812420146309"
+          "title": "Cuba Reports First Injury After US Strike on Havana Port",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQdUtFU2FYclJjcS1vMGN3clFTZTEyUDYzU2xtYl9wc19mVU1Od1JRX1FZRnc3VEY0cDJETXBMdVA5RUtEY1RYZFIyVU00bmw3WWMzZXpERDhrS0dtNi1PdGl0RFMzdDUwYkhyVDlsd3EyM1dDMjYwMWluSXJOTGNYRQ?oc=5"
         },
         {
-          "title": "[티조챗] \"내년에 체르노빌급 대재앙 온다\"…억만장자들 생존 벙커 짓는...",
-          "url": "https://n.news.naver.com/mnews/article/448/0000660097?sid=101"
-        }
-      ]
-    },
-    {
-      "code": "RU",
-      "count": 4,
-      "risk_level": "medium",
-      "articles": [
-        {
-          "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-          "url": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port"
-        },
-        {
-          "title": "푸틴 만난 러시아 기업인들 “우크라 전쟁 2년 더”",
-          "url": "https://n.news.naver.com/mnews/article/023/0004017737?sid=104"
-        },
-        {
-          "title": "러, 성탄 휴전 끝나자 키이우 공습… 젤렌스키 \"북한제 미사일 동원\"",
-          "url": "https://n.news.naver.com/mnews/article/469/0000973728?sid=104"
+          "title": "US considers a new Ukrainian grain export corridor through Belarus as agricultural exports fall by 34%.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2lIamxiQ2J0aWhTT3lTWW02ZExtTFVLaTVtU0hiRWJMQndzU3UtN21PNl85V0ZVU1F1b2dGOTN6MS02S3dEY2doYkE4aWJzLW0weU96V3F2TFN0MHFPTTZsNWU3NFdabDNYVHRBQWxIbXBtWkRDdHBPdE5DWk5HUVlULTg5d09LVkUyZmdnZm50V3JfSllsQXlaMlhfLUNYbDlSU2dnNFRkWDRRb3RtNjB5UUNBWFNPVmI00gHDAUFVX3lxTE1LWW9TY2MxYmduU3BPOElyUTk4WVYwak9pWjFuZVhsYmYxR2ZBSkpqV3M2WmR5UlBYbF9KYWg4bzRnQ29nczhBMDhLXzhDYXJ1TzluSm9Bckl0bUdfVHVweTV5MXZ5c0RIVlZDLWJzQ1VYajRmSGdjT1ludlRkZUVUdmFYM2Mzbmh3SmJtYzVEeEpaTzJYYThiMFNQVHFrTmZTM2ZsaGF2MllkTFVDd1JVcG5NZDM0LTlOSjVuQ1dPRlBLcw?oc=5"
         }
       ]
     },
     {
       "code": "UA",
-      "count": 2,
+      "count": 4,
       "risk_level": "medium",
       "articles": [
         {
-          "title": "푸틴 만난 러시아 기업인들 “우크라 전쟁 2년 더”",
-          "url": "https://n.news.naver.com/mnews/article/023/0004017737?sid=104"
+          "title": "‘불확실의 뉴노멀’ 속 빛난 올해의 인물 7인",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334658"
         },
         {
-          "title": "러, 성탄 휴전 끝나자 키이우 공습… 젤렌스키 \"북한제 미사일 동원\"",
-          "url": "https://n.news.naver.com/mnews/article/469/0000973728?sid=104"
+          "title": "US considers a new Ukrainian grain export corridor through Belarus as agricultural exports fall by 34%.",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPM2lIamxiQ2J0aWhTT3lTWW02ZExtTFVLaTVtU0hiRWJMQndzU3UtN21PNl85V0ZVU1F1b2dGOTN6MS02S3dEY2doYkE4aWJzLW0weU96V3F2TFN0MHFPTTZsNWU3NFdabDNYVHRBQWxIbXBtWkRDdHBPdE5DWk5HUVlULTg5d09LVkUyZmdnZm50V3JfSllsQXlaMlhfLUNYbDlSU2dnNFRkWDRRb3RtNjB5UUNBWFNPVmI00gHDAUFVX3lxTE1LWW9TY2MxYmduU3BPOElyUTk4WVYwak9pWjFuZVhsYmYxR2ZBSkpqV3M2WmR5UlBYbF9KYWg4bzRnQ29nczhBMDhLXzhDYXJ1TzluSm9Bckl0bUdfVHVweTV5MXZ5c0RIVlZDLWJzQ1VYajRmSGdjT1ludlRkZUVUdmFYM2Mzbmh3SmJtYzVEeEpaTzJYYThiMFNQVHFrTmZTM2ZsaGF2MllkTFVDd1JVcG5NZDM0LTlOSjVuQ1dPRlBLcw?oc=5"
+        },
+        {
+          "title": "푸틴 만난 러시아 기업인들 “우크라 전쟁 2년 더”",
+          "url": "https://n.news.naver.com/mnews/article/023/0004017737?sid=104"
         }
       ]
     },
     {
-      "code": "SG",
+      "code": "VN",
       "count": 1,
       "risk_level": "low",
       "articles": [
         {
-          "title": "\"중국 방문 때 낙타 만지지 마세요\"…질병청 '해외감염병 지도' 발간",
-          "url": "https://www.mt.co.kr/thebio/2026/12/28/2026122809321095148"
+          "title": "\"月 기름값 1만원 들었는데\"…'오토바이 천국'의 놀라운 변신",
+          "url": "https://n.news.naver.com/mnews/article/015/0005370922?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYUM4WTMwWUkxSVBEaDdQcU1pbXRabjJTRlVCYmI1NFB3eGg3ejB6Y3JDSmRlS0NBTE5lNVZlVGc0UVdsWi00UUVGQnVIWFNDbjFGVzJva1B6dDZFSUVZQlJ1aDQyajRMaTFNdVBPdVZsSWdzUFliRm9FZlFBa2ZOcGg0c0xWWlFJUFZ5QXBYWHJfTFY3aTZVTllSRmptamx5OHV3UnZXYUwtQ2R1cDZqd2pLc3c2eWgyR1pOZmNHMnA?oc=5"
         }
       ]
     }
   ],
-  "total_crisis_countries": 13,
-  "generated_at": "2026-12-28T05:18:36Z"
+  "total_crisis_countries": 14,
+  "generated_at": "2026-12-29T06:23:04Z"
 }
