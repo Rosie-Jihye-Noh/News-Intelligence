@@ -1,0 +1,301 @@
+{
+  "countries": [
+    {
+      "code": "US",
+      "count": 43,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "월가 전문가 \"FOMC, 생산성 향상을 인플레 위험으로 오판\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452093"
+        },
+        {
+          "title": "S&P500 선물, 매파적 FOMC 의사록·AI 불확실성에 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452091"
+        },
+        {
+          "title": "美 21에어, 안전규정 위반 혐의",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61680"
+        }
+      ]
+    },
+    {
+      "code": "KR",
+      "count": 39,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "S&P500 선물, 매파적 FOMC 의사록·AI 불확실성에 하락",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452091"
+        },
+        {
+          "title": "한국해양대-HD이앤씨, 업무협약 체결",
+          "url": "http://www.maritimepress.co.kr/news/articleView.html?idxno=334713"
+        },
+        {
+          "title": "'약세에 울고 강세에도 속앓이'…서울채권시장의 숨 가빴던 한 해",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4452068"
+        }
+      ]
+    },
+    {
+      "code": "IR",
+      "count": 35,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "[종합] \"트럼프, 대이란 추가 공습 검토\"...마러라고서 안보 회의",
+          "url": "https://www.newspim.com/news/view/20261231000622"
+        },
+        {
+          "title": "\"트럼프, 이란 공격 재개 심각하게 검토…오늘 각료회의 소집\"",
+          "url": "https://n.news.naver.com/mnews/article/057/0001984992?sid=104"
+        },
+        {
+          "title": "트럼프, 대이란 공습 재개 논의... 결정은 나지 않아-WSJ",
+          "url": "https://n.news.naver.com/mnews/article/014/0005627214?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "SA",
+      "count": 31,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "유럽 가스값, 8월 이후 최저…미국 LNG 유입에도 낮은 재고는 부담",
+          "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206744"
+        },
+        {
+          "title": "쿠바 때린 트럼프, 또 이란 공격하나…美 안보 수뇌부 긴급 소집",
+          "url": "https://n.news.naver.com/mnews/article/025/0003576478?sid=104"
+        },
+        {
+          "title": "후티, 사우디 유조선·공항 동시다발 공격…홍해 긴장 고조",
+          "url": "https://n.news.naver.com/mnews/article/421/0009374383?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "CN",
+      "count": 30,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "FG, ‘B737-300F’ 화물기 3대 도입",
+          "url": "http://www.cargonews.co.kr/news/articleView.html?idxno=61681"
+        },
+        {
+          "title": "Trump signs legislation to ban Chinese cars from US market",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "title": "트럼프, 中 자동차에 16년 빗장… 2042년까지 美 시장 진입 금지",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004600"
+        }
+      ]
+    },
+    {
+      "code": "YE",
+      "count": 21,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "쿠바 때린 트럼프, 또 이란 공격하나…美 안보 수뇌부 긴급 소집",
+          "url": "https://n.news.naver.com/mnews/article/025/0003576478?sid=104"
+        },
+        {
+          "title": "후티, 사우디 유조선·공항 동시다발 공격…홍해 긴장 고조",
+          "url": "https://n.news.naver.com/mnews/article/421/0009374383?sid=104"
+        },
+        {
+          "title": "예멘 후티 반군, 사우디 수도 54층 빌딩 공격 예고…\"즉시 대피하라\"",
+          "url": "https://n.news.naver.com/mnews/article/421/0009374310?sid=104"
+        }
+      ]
+    },
+    {
+      "code": "TW",
+      "count": 13,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "한국 철강, 대미 수출 호조에도 내년 수출 여건 악화 우려",
+          "url": "https://kidd.co.kr/news/248673"
+        },
+        {
+          "title": "美국방부 \"中, 쿠바서 정보 수집 역량 강화\"…중남미 영향력 경계",
+          "url": "https://n.news.naver.com/mnews/article/003/0014416944?sid=104"
+        },
+        {
+          "title": "“한일 경제공동체 구상은 엄혹한 위기의식에서 출발”[경제정책 줌인]",
+          "url": "https://n.news.naver.com/mnews/article/277/0005862829?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "IN",
+      "count": 10,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "2027년 달라지는 농정, 소득·유통·방역 전반 손질",
+          "url": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103439"
+        },
+        {
+          "title": "인도네시아, 내년 1월부터 'Zero ODOL' 전면 시행…과적·과대 차량 근절...",
+          "url": "https://n.news.naver.com/mnews/article/014/0005627178?sid=104"
+        },
+        {
+          "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
+          "url": "https://www.cnbc.com/2026/12/31/india-gold-loan-bain-blackstone.html"
+        }
+      ]
+    },
+    {
+      "code": "JP",
+      "count": 9,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "한국 철강, 대미 수출 호조에도 내년 수출 여건 악화 우려",
+          "url": "https://kidd.co.kr/news/248673"
+        },
+        {
+          "title": "저가 앞세운 中에 엔저 탄 日까지 가세…韓 LNG선 '샌드위치 위기' 올까",
+          "url": "https://n.news.naver.com/mnews/article/003/0014417114?sid=101"
+        },
+        {
+          "title": "돔구장 유치 넘어 지역 상생으로… 부산 동구청, 발전 전략 수립",
+          "url": "https://n.news.naver.com/mnews/article/082/0001414323?sid=102"
+        }
+      ]
+    },
+    {
+      "code": "RU",
+      "count": 7,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "트럼프·푸틴, '우크라 3자회담' 합의…1월 아부다비서 만난다",
+          "url": "https://www.mt.co.kr/world/2026/12/31/2026123110513969794"
+        },
+        {
+          "title": "후티, 사우디 유조선·공항 동시다발 공격…홍해 긴장 고조",
+          "url": "https://n.news.naver.com/mnews/article/421/0009374383?sid=104"
+        },
+        {
+          "title": "Russia Loses More Military Vehicles in 2026 Than in Previous Four Years of Full-Scale War Combined",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUkh4THl1bFppNTU5bFpwVW82Y1ZnR2JsbVozZXZpMThqWGJUNUF6bW9FaUxoYkI2OE42MFlhbkFXS0R0RVA2ZzNxQjBtQUlTMGt3d2dmZkhSVDh6bUZuTU44QjEtUm5FRTF2MHFjcjNmSUdLd0VESFNPcE9rVklZMnlLV29FM1VNZjhSdXF3MzBseGlGMHBuaWtEVlo1MUhJLU1oWXZQTklLOWNnbGFxQkdkbDVXV21DZWlENDVKNllBRWdhSk54c0dLb3NXM0pSLW9FVXdtbFFicUVXZ1E?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "GB",
+      "count": 6,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "World news today: Houthis claim Jeddah strike, Ukraine truce starts",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MLTVVZ1JfVjN2MTl6WHNfQVZZTDVCODFWU1NkMTNyU3ZxbTlTZDVvMXpxc19SUnJsRFNURno5MkpHMC1FZm9lTzhlNGdOSDJKekc1aEtnMlpHdUVDQjFPOVBvLWk3OXJlcnBKV0Nlckh3dw?oc=5"
+        },
+        {
+          "title": "EU–UK deal buys carmakers time but risks undermining local cathode production",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNzBEUDZZdG5iQXpmMVZlR1FlODRUUW4wU0d5ekVHdkI0VW1IbnByek9VTUdlaWhSNENuckFuSXZEV0p2MHNRc29qQ1MzR0hSakFBRFFmSGl4aUVaa3ZXOVBQVUYxRjhYbEcwQ0RYRXRucW82bFVldFpQeTRBdkxoN1RIMzJEMlAzYUJuNElYdHZYZGhfakdad2YwMnNMbncwZXpqTkRyQ2czWUZOa2lqWFlObHNjXy1RRnpnN2JrVQ?oc=5"
+        },
+        {
+          "title": "해상법 브리핑(41)",
+          "url": "https://www.monthlymaritimekorea.com/news/articleView.html?idxno=58493"
+        }
+      ]
+    },
+    {
+      "code": "UA",
+      "count": 5,
+      "risk_level": "high",
+      "articles": [
+        {
+          "title": "트럼프·푸틴, '우크라 3자회담' 합의…1월 아부다비서 만난다",
+          "url": "https://www.mt.co.kr/world/2026/12/31/2026123110513969794"
+        },
+        {
+          "title": "후티, 사우디 유조선·공항 동시다발 공격…홍해 긴장 고조",
+          "url": "https://n.news.naver.com/mnews/article/421/0009374383?sid=104"
+        },
+        {
+          "title": "World news today: Houthis claim Jeddah strike, Ukraine truce starts",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MLTVVZ1JfVjN2MTl6WHNfQVZZTDVCODFWU1NkMTNyU3ZxbTlTZDVvMXpxc19SUnJsRFNURno5MkpHMC1FZm9lTzhlNGdOSDJKekc1aEtnMlpHdUVDQjFPOVBvLWk3OXJlcnBKV0Nlckh3dw?oc=5"
+        }
+      ]
+    },
+    {
+      "code": "VN",
+      "count": 4,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "HS효성, '2026 올해의 자랑스러운 HS효성인' 선정…베트남 사업 경쟁력 ...",
+          "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160718"
+        },
+        {
+          "title": "“한일 경제공동체 구상은 엄혹한 위기의식에서 출발”[경제정책 줌인]",
+          "url": "https://n.news.naver.com/mnews/article/277/0005862829?sid=101"
+        },
+        {
+          "title": "한국석유공사, 비축기지 2000만배럴 증설…베트남선 원유 추가 발견 성...",
+          "url": "https://n.news.naver.com/mnews/article/015/0005371487?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "AE",
+      "count": 2,
+      "risk_level": "medium",
+      "articles": [
+        {
+          "title": "트럼프·푸틴, '우크라 3자회담' 합의…1월 아부다비서 만난다",
+          "url": "https://www.mt.co.kr/world/2026/12/31/2026123110513969794"
+        },
+        {
+          "title": "FUJAIRAH DATA: Oil product stockpiles end 2026 with record annual drop",
+          "url": "https://www.hellenicshippingnews.com/fujairah-data-oil-product-stockpiles-end-2026-with-record-annual-drop/"
+        }
+      ]
+    },
+    {
+      "code": "NL",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "마이크론 2%↓…SK하닉·ASML 10조원 계약에 과잉공급 우려",
+          "url": "https://www.mt.co.kr/world/2026/12/31/2026123110311056421"
+        }
+      ]
+    },
+    {
+      "code": "DE",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "“한일 경제공동체 구상은 엄혹한 위기의식에서 출발”[경제정책 줌인]",
+          "url": "https://n.news.naver.com/mnews/article/277/0005862829?sid=101"
+        }
+      ]
+    },
+    {
+      "code": "FR",
+      "count": 1,
+      "risk_level": "low",
+      "articles": [
+        {
+          "title": "'Chance to free Cuba': Trump announces US 'precision' strike on the Port of Havana",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYUM4WTMwWUkxSVBEaDdQcU1pbXRabjJTRlVCYmI1NFB3eGg3ejB6Y3JDSmRlS0NBTE5lNVZlVGc0UVdsWi00UUVGQnVIWFNDbjFGVzJva1B6dDZFSUVZQlJ1aDQyajRMaTFNdVBPdVZsSWdzUFliRm9FZlFBa2ZOcGg0c0xWWlFJUFZ5QXBYWHJfTFY3aTZVTllSRmptamx5OHV3UnZXYUwtQ2R1cDZqd2pLc3c2eWgyR1pOZmNHMnA?oc=5"
+        }
+      ]
+    }
+  ],
+  "total_crisis_countries": 17,
+  "generated_at": "2026-12-31T05:32:50Z"
+}
